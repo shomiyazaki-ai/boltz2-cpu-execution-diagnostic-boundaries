@@ -1,0 +1,16 @@
+version: 1
+sequences:
+- rna:
+    id: A
+    sequence: GAAGAAGAG
+    modifications:
+    - position: 1
+      ccd: GMP
+- dna:
+    id: B
+    sequence: CTCTTCTTC
+    modifications:
+    - position: 1
+      ccd: MCY
+    - position: 9
+      ccd: 5CM

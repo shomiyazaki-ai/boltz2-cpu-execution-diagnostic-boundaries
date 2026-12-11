@@ -130,7 +130,7 @@ z
 " clip-path="url(#p537b282277)" style="fill: #a56920; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #a56920; stroke-width: 1.4; stroke-linecap: round"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17394d" x="25.2" y="28.8" transform="rotate(-0 25.2 28.8)">Evidence and execution boundaries</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17394d" x="25.2" y="28.8" transform="rotate(-0 25.2 28.8)">November CPU attempts and diagnostic boundaries</text>
    </g>
    <g id="text_2">
     <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53646c" x="25.2" y="56.16" transform="rotate(-0 25.2 56.16)">Frozen Windows 11 · CPU only · ~16 GiB RAM · Boltz-2 v2.2.1</text>
@@ -180,14 +180,14 @@ z
     <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #74787c" x="43.2" y="431.664375" transform="rotate(-0 43.2 431.664375)">Real-model stage diagnostics</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243a43" x="43.2" y="461.238281" transform="rotate(-0 43.2 461.238281)">NOT RUN (internal diagnostic ③-C)</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243a43" x="43.2" y="461.238281" transform="rotate(-0 43.2 461.238281)">NOT RUN (November stage tracing)</text>
    </g>
    <g id="text_16">
     <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a56920" x="478.8" y="431.664375" transform="rotate(-0 478.8 431.664375)">Final feasibility decision</text>
    </g>
    <g id="text_17">
     <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #243a43" transform="translate(478.8 461.238281)">NO-GO / research STOP (B1)</text>
-    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #243a43" transform="translate(478.8 476.063359)">Independent scientific MSC not established</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #243a43" transform="translate(478.8 476.063359)">November 263-token campaign only</text>
    </g>
    <g id="text_18">
     <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53646c" x="28.8" y="529.92" transform="rotate(-0 28.8 529.92)">Evidence map, not a timeline. Small-test PASS does not establish real-model completion, improvement or safety.</text>

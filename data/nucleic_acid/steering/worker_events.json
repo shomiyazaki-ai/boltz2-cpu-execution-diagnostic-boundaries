@@ -1,0 +1,14 @@
+[
+  {
+    "seq": 1,
+    "event": "CLAIMED",
+    "elapsed_ns": 407000000
+  },
+  {
+    "seq": 2,
+    "event": "WORKER_EXCEPTION",
+    "error_type": "MemoryError",
+    "error_reason": "PILOT_GATE_A_DENIED_BEFORE_LOAD",
+    "elapsed_ns": 9000000000
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "input": {
+    "record_id": "L",
+    "sha256": "d0f7aac53b6ea13be79d0336afb02aca8f3232b9ea5e7ba306a300da2448feda",
+    "rna_M": "CUGGGCGG",
+    "rna_N": "CCGCCUGG",
+    "modifications": {
+      "M1": "0C",
+      "M2": "0U",
+      "M3": "0G",
+      "M4": "0G",
+      "M5": "0G",
+      "M6": "0C",
+      "M7": "0G",
+      "M8": "0G",
+      "N1": "0C",
+      "N2": "0C",
+      "N3": "0G",
+      "N4": "0C",
+      "N5": "0C",
+      "N6": "0U",
+      "N7": "0G",
+      "N8": "0G"
+    },
+    "chains": 2,
+    "residues": 16,
+    "tokens": 16,
+    "heavy_atoms": 344,
+    "sugar_stereocenters": 64,
+    "adjacent_links": 14
+  },
+  "checkpoint": {
+    "model": "boltz2",
+    "version": "2.2.1",
+    "bytes": 2286561469,
+    "sha256": "090e82ac8c92f5e943fa1b39e7410a44027bea7243c0bbb3caa67a77fc1428e1"
+  },
+  "data": {
+    "num_workers": 0,
+    "override_method": null,
+    "affinity": false
+  },
+  "preprocess": {
+    "use_msa_server": false,
+    "preprocessing_threads": 1,
+    "max_msa_seqs": 8192,
+    "templates": false,
+    "additional_constraints": false
+  },
+  "use_potentials": true
+}

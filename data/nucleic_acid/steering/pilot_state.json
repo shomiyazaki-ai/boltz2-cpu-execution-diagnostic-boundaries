@@ -1,0 +1,12 @@
+{
+  "status": "BLOCKED",
+  "attempt_consumed": true,
+  "real_load": "NOT_OBSERVED",
+  "real_predict": "NOT_OBSERVED",
+  "science_review": "PENDING",
+  "release_manifest_sha256": "55bc21d7ca08bf98747b64d09b458d2cfbb040765b75fe235029c97c2c2cfda4",
+  "reviewed_validation_sha256": "40cba416c2e37952e6bffce89f6cd38cb777aade585f249f138eb7c32e44e7e0",
+  "stop_reason": "Stop: REAL_WORKER_EXCEPTION:MemoryError:PILOT_GATE_A_DENIED_BEFORE_LOAD",
+  "cleanup_errors": [],
+  "post_errors": []
+}

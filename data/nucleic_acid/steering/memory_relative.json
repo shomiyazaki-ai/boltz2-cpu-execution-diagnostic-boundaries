@@ -1,0 +1,436 @@
+[
+  {
+    "seq": 1,
+    "elapsed_ns": 0,
+    "stage": "PRECHECK",
+    "available_physical_bytes": 9938014208,
+    "commit_headroom_bytes": 10367553536
+  },
+  {
+    "seq": 2,
+    "elapsed_ns": 32000000,
+    "stage": "SUSPENDED",
+    "available_physical_bytes": 9937559552,
+    "commit_headroom_bytes": 10366275584
+  },
+  {
+    "seq": 3,
+    "elapsed_ns": 32000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9937559552,
+    "commit_headroom_bytes": 10366275584
+  },
+  {
+    "seq": 4,
+    "elapsed_ns": 188000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9920278528,
+    "commit_headroom_bytes": 10348630016
+  },
+  {
+    "seq": 5,
+    "elapsed_ns": 344000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9908666368,
+    "commit_headroom_bytes": 10339069952
+  },
+  {
+    "seq": 6,
+    "elapsed_ns": 485000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9909678080,
+    "commit_headroom_bytes": 10345103360
+  },
+  {
+    "seq": 7,
+    "elapsed_ns": 641000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9866010624,
+    "commit_headroom_bytes": 10293313536
+  },
+  {
+    "seq": 8,
+    "elapsed_ns": 782000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9832083456,
+    "commit_headroom_bytes": 10222501888
+  },
+  {
+    "seq": 9,
+    "elapsed_ns": 938000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9799098368,
+    "commit_headroom_bytes": 10199040000
+  },
+  {
+    "seq": 10,
+    "elapsed_ns": 1094000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9794674688,
+    "commit_headroom_bytes": 10192429056
+  },
+  {
+    "seq": 11,
+    "elapsed_ns": 1235000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9789476864,
+    "commit_headroom_bytes": 10185437184
+  },
+  {
+    "seq": 12,
+    "elapsed_ns": 1391000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9784778752,
+    "commit_headroom_bytes": 10185277440
+  },
+  {
+    "seq": 13,
+    "elapsed_ns": 1532000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9783271424,
+    "commit_headroom_bytes": 10180358144
+  },
+  {
+    "seq": 14,
+    "elapsed_ns": 1688000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9761513472,
+    "commit_headroom_bytes": 10165702656
+  },
+  {
+    "seq": 15,
+    "elapsed_ns": 1844000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9759715328,
+    "commit_headroom_bytes": 10164654080
+  },
+  {
+    "seq": 16,
+    "elapsed_ns": 1985000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9755828224,
+    "commit_headroom_bytes": 10156429312
+  },
+  {
+    "seq": 17,
+    "elapsed_ns": 2141000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9738932224,
+    "commit_headroom_bytes": 10147205120
+  },
+  {
+    "seq": 18,
+    "elapsed_ns": 2282000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9734987776,
+    "commit_headroom_bytes": 10138222592
+  },
+  {
+    "seq": 19,
+    "elapsed_ns": 2438000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9738182656,
+    "commit_headroom_bytes": 10139504640
+  },
+  {
+    "seq": 20,
+    "elapsed_ns": 2594000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9728753664,
+    "commit_headroom_bytes": 10128187392
+  },
+  {
+    "seq": 21,
+    "elapsed_ns": 2735000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9713127424,
+    "commit_headroom_bytes": 10119151616
+  },
+  {
+    "seq": 22,
+    "elapsed_ns": 2891000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9708855296,
+    "commit_headroom_bytes": 10114936832
+  },
+  {
+    "seq": 23,
+    "elapsed_ns": 3032000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9698697216,
+    "commit_headroom_bytes": 10108055552
+  },
+  {
+    "seq": 24,
+    "elapsed_ns": 3188000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9690771456,
+    "commit_headroom_bytes": 10101051392
+  },
+  {
+    "seq": 25,
+    "elapsed_ns": 3344000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9684553728,
+    "commit_headroom_bytes": 10095845376
+  },
+  {
+    "seq": 26,
+    "elapsed_ns": 3485000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9679691776,
+    "commit_headroom_bytes": 10092142592
+  },
+  {
+    "seq": 27,
+    "elapsed_ns": 3641000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9672478720,
+    "commit_headroom_bytes": 10086928384
+  },
+  {
+    "seq": 28,
+    "elapsed_ns": 3782000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9678557184,
+    "commit_headroom_bytes": 10075803648
+  },
+  {
+    "seq": 29,
+    "elapsed_ns": 3938000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9676349440,
+    "commit_headroom_bytes": 10070724608
+  },
+  {
+    "seq": 30,
+    "elapsed_ns": 4094000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9662443520,
+    "commit_headroom_bytes": 10032480256
+  },
+  {
+    "seq": 31,
+    "elapsed_ns": 4235000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9649389568,
+    "commit_headroom_bytes": 10026201088
+  },
+  {
+    "seq": 32,
+    "elapsed_ns": 4391000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9635663872,
+    "commit_headroom_bytes": 10012708864
+  },
+  {
+    "seq": 33,
+    "elapsed_ns": 4532000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9622265856,
+    "commit_headroom_bytes": 10005676032
+  },
+  {
+    "seq": 34,
+    "elapsed_ns": 4688000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9613864960,
+    "commit_headroom_bytes": 9966821376
+  },
+  {
+    "seq": 35,
+    "elapsed_ns": 4844000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9609486336,
+    "commit_headroom_bytes": 9962823680
+  },
+  {
+    "seq": 36,
+    "elapsed_ns": 4985000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9606459392,
+    "commit_headroom_bytes": 9959055360
+  },
+  {
+    "seq": 37,
+    "elapsed_ns": 5141000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9601916928,
+    "commit_headroom_bytes": 9948438528
+  },
+  {
+    "seq": 38,
+    "elapsed_ns": 5282000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9580044288,
+    "commit_headroom_bytes": 9938677760
+  },
+  {
+    "seq": 39,
+    "elapsed_ns": 5438000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9566298112,
+    "commit_headroom_bytes": 9931104256
+  },
+  {
+    "seq": 40,
+    "elapsed_ns": 5594000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9564135424,
+    "commit_headroom_bytes": 9925734400
+  },
+  {
+    "seq": 41,
+    "elapsed_ns": 5735000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9558302720,
+    "commit_headroom_bytes": 9923579904
+  },
+  {
+    "seq": 42,
+    "elapsed_ns": 5891000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9557680128,
+    "commit_headroom_bytes": 9920516096
+  },
+  {
+    "seq": 43,
+    "elapsed_ns": 6032000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9557274624,
+    "commit_headroom_bytes": 9920937984
+  },
+  {
+    "seq": 44,
+    "elapsed_ns": 6188000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9558597632,
+    "commit_headroom_bytes": 9921007616
+  },
+  {
+    "seq": 45,
+    "elapsed_ns": 6344000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9556918272,
+    "commit_headroom_bytes": 9919901696
+  },
+  {
+    "seq": 46,
+    "elapsed_ns": 6485000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9553858560,
+    "commit_headroom_bytes": 9916510208
+  },
+  {
+    "seq": 47,
+    "elapsed_ns": 6641000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9552035840,
+    "commit_headroom_bytes": 9916510208
+  },
+  {
+    "seq": 48,
+    "elapsed_ns": 6782000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9547673600,
+    "commit_headroom_bytes": 9914310656
+  },
+  {
+    "seq": 49,
+    "elapsed_ns": 6938000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9538326528,
+    "commit_headroom_bytes": 9904967680
+  },
+  {
+    "seq": 50,
+    "elapsed_ns": 7094000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9539100672,
+    "commit_headroom_bytes": 9906065408
+  },
+  {
+    "seq": 51,
+    "elapsed_ns": 7235000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9539665920,
+    "commit_headroom_bytes": 9906487296
+  },
+  {
+    "seq": 52,
+    "elapsed_ns": 7391000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9538465792,
+    "commit_headroom_bytes": 9905451008
+  },
+  {
+    "seq": 53,
+    "elapsed_ns": 7532000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9539743744,
+    "commit_headroom_bytes": 9906507776
+  },
+  {
+    "seq": 54,
+    "elapsed_ns": 7688000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9539260416,
+    "commit_headroom_bytes": 9905545216
+  },
+  {
+    "seq": 55,
+    "elapsed_ns": 7844000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9541906432,
+    "commit_headroom_bytes": 9906122752
+  },
+  {
+    "seq": 56,
+    "elapsed_ns": 7985000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9542193152,
+    "commit_headroom_bytes": 9905127424
+  },
+  {
+    "seq": 57,
+    "elapsed_ns": 8141000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9540923392,
+    "commit_headroom_bytes": 9905160192
+  },
+  {
+    "seq": 58,
+    "elapsed_ns": 8282000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9542316032,
+    "commit_headroom_bytes": 9906384896
+  },
+  {
+    "seq": 59,
+    "elapsed_ns": 8438000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9541464064,
+    "commit_headroom_bytes": 9905348608
+  },
+  {
+    "seq": 60,
+    "elapsed_ns": 8594000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9542111232,
+    "commit_headroom_bytes": 9906401280
+  },
+  {
+    "seq": 61,
+    "elapsed_ns": 8735000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9541844992,
+    "commit_headroom_bytes": 9905348608
+  },
+  {
+    "seq": 62,
+    "elapsed_ns": 8891000000,
+    "stage": "LOAD",
+    "available_physical_bytes": 9542385664,
+    "commit_headroom_bytes": 9906401280
+  }
+]

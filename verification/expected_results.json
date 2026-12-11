@@ -43,6 +43,6 @@
   "s3_overlimit_peak_job_memory_used_bytes": 101978112,
   "b1_decision": "NO_GO_TO_B2_UNDER_FIXED_STOP_RULE",
   "real_model_stage_diagnostics": "NOT RUN",
-  "independent_scientific_MSC": "NOT ESTABLISHED",
-  "historical_windows_reexecution": "NOT RUN"
+  "historical_windows_reexecution": "NOT RUN",
+  "campaign": "November 263-token campaign"
 }

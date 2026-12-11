@@ -22,10 +22,10 @@ def main():
     from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
     plt.rcParams.update({'font.family':'DejaVu Sans','font.size':11,'svg.fonttype':'none','axes.spines.top':False,'axes.spines.right':False,'savefig.facecolor':'white','svg.hashsalt':'C01_CD_v1.0.0'})
     dest.mkdir(parents=True,exist_ok=True)
-    state=json.loads((root/'figures/figure1_states.json').read_text())
+    state=json.loads((root/'figures/figure1_states.json').read_text(encoding='utf-8'))
     fig,ax=plt.subplots(figsize=(12.4,7.5));ax.set_xlim(0,12.4);ax.set_ylim(0,7.5);ax.axis('off')
     colors={'real':('#EAF1F7','#376281'),'limited':('#EDF4F2','#3C6E60'),'unrun':('#F2F2F2','#74787C'),'stop':('#FFF0DB','#A56920')}
-    ax.text(.35,7.1,'Evidence and execution boundaries',fontsize=20,fontweight='bold',color='#17394D')
+    ax.text(.35,7.1,'November CPU attempts and diagnostic boundaries',fontsize=20,fontweight='bold',color='#17394D')
     ax.text(.35,6.72,'Frozen Windows 11 · CPU only · ~16 GiB RAM · Boltz-2 v2.2.1',fontsize=12,color='#53646C')
     def box(x,y,w,h,title,body,typ):
         bg,edge=colors[typ];ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle='round,pad=0.07,rounding_size=0.12',linewidth=1.3,edgecolor=edge,facecolor=bg))
@@ -39,8 +39,8 @@ def main():
     box(4.55,2.66,3.45,1.44,'Synthetic tracing','Complete / exception / abrupt\nEvent-contract checks\nSynthetic modules', 'limited')
     cap_mib=state['windows_small_workers']['cap_bytes']//(1024**2)
     box(8.5,2.66,3.5,1.44,'Windows small workers',f'Final S3 v1.2: {cap_mib} MiB cap\nNormal / denial / cleanup\nNo full-model safety proof','limited')
-    box(.4,.65,5.55,1.24,'Real-model stage diagnostics',state['real_model_stage_diagnostics']+' (internal diagnostic ③-C)','unrun')
-    box(6.45,.65,5.55,1.24,'Final feasibility decision',state['final_decision']+' (B1)\nIndependent scientific MSC not established','stop')
+    box(.4,.65,5.55,1.24,'Real-model stage diagnostics',state['real_model_stage_diagnostics']+' (November stage tracing)','unrun')
+    box(6.45,.65,5.55,1.24,'Final feasibility decision',state['final_decision']+' (B1)\nNovember 263-token campaign only','stop')
     # The dashed relation is a decision boundary, not a successful execution path.
     ax.add_patch(FancyArrowPatch((6.45,1.26),(5.98,1.26),arrowstyle='-|>',mutation_scale=13,linewidth=1.4,color='#A56920',linestyle='--'))
     ax.text(.4,.14,'Evidence map, not a timeline. Small-test PASS does not establish real-model completion, improvement or safety.',fontsize=10.5,color='#53646C')

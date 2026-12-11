@@ -1,0 +1,18 @@
+case,table,rows,max_abs_primary_delta,outside_abs_1e_9,level
+H,stereo,63,3.3306690738754696e-16,0,independent numerical implementation
+H,bonds,417,2.220446049250313e-16,0,independent numerical implementation
+H,angles,645,2.842170943040401e-14,0,independent numerical implementation
+H,nonbonded,328,4.440892098500626e-16,0,independent numerical implementation
+H,base_pairs,22,4.440892098500626e-16,0,independent numerical implementation
+H,ring_RMS,36,1.393074024191865e-13,0,independent numerical implementation
+H,local_residue_geometry,18,,,Archived same-code replay only. Excluded from independent row count
+H,local_contact_geometry,32,,,Archived same-code replay only. Excluded from independent row count
+L,stereo,64,3.3306690738754696e-16,0,independent numerical implementation
+L,bonds,382,2.220446049250313e-16,0,independent numerical implementation
+L,angles,592,5.684341886080802e-14,0,independent numerical implementation
+L,nonbonded,306,4.440892098500626e-16,0,independent numerical implementation
+L,base_pairs,22,4.440892098500626e-16,0,independent numerical implementation
+L,ring_RMS,32,7.241342941943785e-14,0,independent numerical implementation
+L,input_stereo,64,2.220446049250313e-16,0,independent numerical implementation
+L,local_residue_geometry,16,,,Archived same-code replay only. Excluded from independent row count
+L,local_contact_geometry,28,,,Archived same-code replay only. Excluded from independent row count

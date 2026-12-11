@@ -1,0 +1,42 @@
+version: 1
+sequences:
+- rna:
+    id: M
+    sequence: CUGGGCGG
+    modifications:
+    - position: 1
+      ccd: 0C
+    - position: 2
+      ccd: 0U
+    - position: 3
+      ccd: 0G
+    - position: 4
+      ccd: 0G
+    - position: 5
+      ccd: 0G
+    - position: 6
+      ccd: 0C
+    - position: 7
+      ccd: 0G
+    - position: 8
+      ccd: 0G
+- rna:
+    id: N
+    sequence: CCGCCUGG
+    modifications:
+    - position: 1
+      ccd: 0C
+    - position: 2
+      ccd: 0C
+    - position: 3
+      ccd: 0G
+    - position: 4
+      ccd: 0C
+    - position: 5
+      ccd: 0C
+    - position: 6
+      ccd: 0U
+    - position: 7
+      ccd: 0G
+    - position: 8
+      ccd: 0G

@@ -1,0 +1,35 @@
+{
+  "reference_satisfied": 64,
+  "mirror_violations": 64,
+  "output_violations": 64,
+  "reference_penalty": 0.0,
+  "mirror_penalty": 70.69616593359659,
+  "saved_mirror_penalty": 70.6961669921875,
+  "mirror_fd_gradient_norm": 11.080069825753114,
+  "saved_gradient_norm": 11.080073356628418,
+  "mirror_directional_fd": -11.080069355315914,
+  "mirror_descent_energy": 70.67400586659764,
+  "indices": [
+    175,
+    177
+  ],
+  "raw_bounds": [
+    1.680874228477478,
+    1.7008742094039917
+  ],
+  "effective_bounds": [
+    1.4707649499177933,
+    1.9134834855794907
+  ],
+  "saved_bounds": [
+    1.4707649946212769,
+    1.9134835004806519
+  ],
+  "artificial_distance": 0.626983642578125,
+  "actual_cif_distance": 0.6269911376566655,
+  "isolated_penalty": 0.8437813073396683,
+  "isolated_gradient_norm": 1.4142135623730951,
+  "isolated_directional_fd": -1.4142135623842478,
+  "isolated_descent_distance": 0.6298120697028935,
+  "saved_isolated_penalty": 0.8437813520431519
+}

@@ -1,0 +1,38 @@
+{
+  "input": {
+    "record_id": "H_OH",
+    "sha256": "7bf259b7a932330116168402aefe765776f579a1a281a26a2c4655e9dfbd54f2",
+    "rna_A": "GAAGAAGAG",
+    "dna_B": "CTCTTCTTC",
+    "modifications": {
+      "A1": "GMP",
+      "B1": "MCY",
+      "B9": "5CM"
+    },
+    "chains": 2,
+    "residues": 18,
+    "tokens": 18,
+    "heavy_atoms": 374,
+    "sugar_stereocenters": 63,
+    "adjacent_links": 16
+  },
+  "checkpoint": {
+    "model": "boltz2",
+    "version": "2.2.1",
+    "bytes": 2286561469,
+    "sha256": "090e82ac8c92f5e943fa1b39e7410a44027bea7243c0bbb3caa67a77fc1428e1"
+  },
+  "data": {
+    "num_workers": 0,
+    "override_method": null,
+    "affinity": false
+  },
+  "preprocess": {
+    "use_msa_server": false,
+    "preprocessing_threads": 1,
+    "max_msa_seqs": 8192,
+    "templates": false,
+    "additional_constraints": false
+  },
+  "use_potentials": false
+}

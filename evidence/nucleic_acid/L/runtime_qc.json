@@ -1,0 +1,56 @@
+{
+  "technical_output_complete": "PASS",
+  "chemical_geometry_eligibility": "FAIL",
+  "science_review": "PENDING",
+  "errors": [],
+  "files": [
+    {
+      "name": "L_model_0.cif",
+      "bytes": 29529,
+      "sha256": "af548ce30ffd398d4e221b357a024bab638de4df922d9e120256334026ff005b"
+    },
+    {
+      "name": "confidence_L_model_0.json",
+      "bytes": 673,
+      "sha256": "419ee2a5151ee44e254d1ddf5fdc54073320b9b17f14a734bf77da4354a28b0a"
+    },
+    {
+      "name": "pae_L_model_0.npz",
+      "bytes": 1165,
+      "sha256": "7b0392970437c771e435956e0a123a823ecce48672085b93b0002f6dc9341273"
+    },
+    {
+      "name": "pde_L_model_0.npz",
+      "bytes": 938,
+      "sha256": "e5999d198ffed44d8d39efc0b6938395f02145c6288c78d4d1901720fba98c26"
+    },
+    {
+      "name": "plddt_L_model_0.npz",
+      "bytes": 271,
+      "sha256": "88e818bb7842a212beedc1ce33ce8daaeb287d495b63adda2cac01000cf2acb4"
+    }
+  ],
+  "optional_matrices": {
+    "pae": {
+      "shape": [
+        16,
+        16
+      ],
+      "dtype": "float32",
+      "minimum": 0.25000032782554626,
+      "maximum": 4.429716110229492,
+      "max_abs_asymmetry": 1.5506937503814697
+    },
+    "pde": {
+      "shape": [
+        16,
+        16
+      ],
+      "dtype": "float32",
+      "minimum": 0.25000014901161194,
+      "maximum": 0.6687538623809814,
+      "max_abs_asymmetry": 0.0
+    }
+  },
+  "atoms": 344
+}

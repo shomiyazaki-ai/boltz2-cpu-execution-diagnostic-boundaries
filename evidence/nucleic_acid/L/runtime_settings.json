@@ -1,0 +1,91 @@
+{
+  "observed": {
+    "torch_intraop_threads": 2,
+    "torch_interop_threads": 1,
+    "gradient_enabled": false,
+    "float32_matmul_precision": "highest"
+  },
+  "runtime": {
+    "seed": 42,
+    "torch_intraop_threads": 2,
+    "torch_interop_threads": 1,
+    "gradient_enabled": false,
+    "float32_matmul_precision": "highest",
+    "rdkit_pickle_properties": "AllProps"
+  },
+  "checkpoint_kwargs": {
+    "strict": true,
+    "map_location": "cpu",
+    "ema": false,
+    "use_kernels": false,
+    "predict_args": {
+      "recycling_steps": 3,
+      "sampling_steps": 200,
+      "diffusion_samples": 1,
+      "max_parallel_samples": 1,
+      "write_confidence_summary": true,
+      "write_full_pae": false,
+      "write_full_pde": false
+    },
+    "diffusion_process_args": {
+      "gamma_0": 0.8,
+      "gamma_min": 1.0,
+      "noise_scale": 1.003,
+      "rho": 7,
+      "step_scale": 1.5,
+      "sigma_min": 0.0001,
+      "sigma_max": 160.0,
+      "sigma_data": 16.0,
+      "P_mean": -1.2,
+      "P_std": 1.5,
+      "coordinate_augmentation": true,
+      "alignment_reverse_diff": true,
+      "synchronize_sigmas": true
+    },
+    "pairformer_args": {
+      "num_blocks": 64,
+      "num_heads": 16,
+      "dropout": 0.0,
+      "activation_checkpointing": false,
+      "offload_to_cpu": false,
+      "v2": true
+    },
+    "msa_args": {
+      "msa_s": 64,
+      "msa_blocks": 4,
+      "msa_dropout": 0.0,
+      "z_dropout": 0.0,
+      "use_paired_feature": true,
+      "pairwise_head_width": 32,
+      "pairwise_num_heads": 4,
+      "activation_checkpointing": false,
+      "offload_to_cpu": false,
+      "subsample_msa": false,
+      "num_subsampled_msa": 1024
+    },
+    "steering_args": {
+      "fk_steering": false,
+      "num_particles": 3,
+      "fk_lambda": 4.0,
+      "fk_resampling_interval": 3,
+      "physical_guidance_update": false,
+      "contact_guidance_update": true,
+      "num_gd_steps": 20
+    }
+  },
+  "trainer": {
+    "accelerator": "cpu",
+    "devices": 1,
+    "strategy": "auto",
+    "precision": "32-true",
+    "enable_checkpointing": false,
+    "logger": false,
+    "enable_progress_bar": false
+  },
+  "writer": {
+    "output_format": "mmcif",
+    "boltz2": true,
+    "write_embeddings": false
+  },
+  "base_config_sha256": "ba3fa122a7e4dcc411d21bee04d8262be4430e5d2dfa15c7216064a09d2fb1bc"
+}

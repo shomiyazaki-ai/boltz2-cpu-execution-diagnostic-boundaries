@@ -26,7 +26,7 @@
     },
     {
       "line": 46,
-      "text": "**NO-GO to B2 at this time.** The design issues are fixable in principle but the available evidence does not justify meaningful and safe post-checkpoint diagnostic reachability in the current 16 GiB machine. The STOP rule was agreed in advance. Retain S1–S4 and both failed runs. Do not execute more inference or publish a Technical Record automatically; MSC/minimum-claim and output venue are separate later Work decisions."
+      "text": "**NO-GO to B2 at this time.** The design issues are fixable in principle but the available evidence does not justify meaningful and safe post-checkpoint diagnostic reachability in the current 16 GiB machine. The STOP rule was agreed in advance. Retain S1–S4 and both failed runs. […]"
     }
   ]
 }

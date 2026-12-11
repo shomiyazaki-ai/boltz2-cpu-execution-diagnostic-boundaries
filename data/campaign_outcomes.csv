@@ -1,0 +1,6 @@
+case,tokens,inference,prediction,coordinates,technical_contract,chemical_assessment
+Standard,263,Memory stop,No return,None saved,Not run,Not assessed
+Chunking,263,Memory stop,No return,None saved,Not run,Not assessed
+H_OH,18,Reached,Returned,CIF saved,Fail,Limited pass
+Direct L,16,Reached,Returned,CIF saved,Pass,Fail
+L steering,16,Pre-load block,Unreached,None saved,Not run,Not evaluated

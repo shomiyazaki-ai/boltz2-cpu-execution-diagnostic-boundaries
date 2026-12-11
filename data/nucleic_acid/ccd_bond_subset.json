@@ -1,0 +1,1396 @@
+{
+  "0C": {
+    "atoms": [
+      {
+        "name": "OP3",
+        "element": "O"
+      },
+      {
+        "name": "P",
+        "element": "P"
+      },
+      {
+        "name": "OP1",
+        "element": "O"
+      },
+      {
+        "name": "OP2",
+        "element": "O"
+      },
+      {
+        "name": "O5'",
+        "element": "O"
+      },
+      {
+        "name": "C5'",
+        "element": "C"
+      },
+      {
+        "name": "C4'",
+        "element": "C"
+      },
+      {
+        "name": "O4'",
+        "element": "O"
+      },
+      {
+        "name": "C3'",
+        "element": "C"
+      },
+      {
+        "name": "O3'",
+        "element": "O"
+      },
+      {
+        "name": "C2'",
+        "element": "C"
+      },
+      {
+        "name": "O2'",
+        "element": "O"
+      },
+      {
+        "name": "C1'",
+        "element": "C"
+      },
+      {
+        "name": "N1",
+        "element": "N"
+      },
+      {
+        "name": "C2",
+        "element": "C"
+      },
+      {
+        "name": "O2",
+        "element": "O"
+      },
+      {
+        "name": "N3",
+        "element": "N"
+      },
+      {
+        "name": "C4",
+        "element": "C"
+      },
+      {
+        "name": "N4",
+        "element": "N"
+      },
+      {
+        "name": "C5",
+        "element": "C"
+      },
+      {
+        "name": "C6",
+        "element": "C"
+      }
+    ],
+    "bonds": [
+      {
+        "atoms": [
+          "OP3",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP1",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP2",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "O5'",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "C5'",
+          "O5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "C5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "C4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "O3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C2'",
+          "C3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C2'",
+          "O2'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "C2'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C6",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "O2"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N3"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N3"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N4"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "atoms": [
+          "C5",
+          "C6"
+        ]
+      }
+    ]
+  },
+  "0G": {
+    "atoms": [
+      {
+        "name": "OP3",
+        "element": "O"
+      },
+      {
+        "name": "P",
+        "element": "P"
+      },
+      {
+        "name": "OP1",
+        "element": "O"
+      },
+      {
+        "name": "OP2",
+        "element": "O"
+      },
+      {
+        "name": "O5'",
+        "element": "O"
+      },
+      {
+        "name": "C5'",
+        "element": "C"
+      },
+      {
+        "name": "C4'",
+        "element": "C"
+      },
+      {
+        "name": "O4'",
+        "element": "O"
+      },
+      {
+        "name": "C3'",
+        "element": "C"
+      },
+      {
+        "name": "O3'",
+        "element": "O"
+      },
+      {
+        "name": "C2'",
+        "element": "C"
+      },
+      {
+        "name": "O2'",
+        "element": "O"
+      },
+      {
+        "name": "C1'",
+        "element": "C"
+      },
+      {
+        "name": "N9",
+        "element": "N"
+      },
+      {
+        "name": "C8",
+        "element": "C"
+      },
+      {
+        "name": "N7",
+        "element": "N"
+      },
+      {
+        "name": "C6",
+        "element": "C"
+      },
+      {
+        "name": "O6",
+        "element": "O"
+      },
+      {
+        "name": "C5",
+        "element": "C"
+      },
+      {
+        "name": "N1",
+        "element": "N"
+      },
+      {
+        "name": "C2",
+        "element": "C"
+      },
+      {
+        "name": "N2",
+        "element": "N"
+      },
+      {
+        "name": "N3",
+        "element": "N"
+      },
+      {
+        "name": "C4",
+        "element": "C"
+      }
+    ],
+    "bonds": [
+      {
+        "atoms": [
+          "OP3",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP1",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP2",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "O5'",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "C5'",
+          "O5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "C5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "C4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "O3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C2'",
+          "C3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C2'",
+          "O2'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "C2'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "N9"
+        ]
+      },
+      {
+        "atoms": [
+          "C8",
+          "N9"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N9"
+        ]
+      },
+      {
+        "atoms": [
+          "C8",
+          "N7"
+        ]
+      },
+      {
+        "atoms": [
+          "C5",
+          "N7"
+        ]
+      },
+      {
+        "atoms": [
+          "C6",
+          "O6"
+        ]
+      },
+      {
+        "atoms": [
+          "C5",
+          "C6"
+        ]
+      },
+      {
+        "atoms": [
+          "C6",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N2"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N3"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N3"
+        ]
+      }
+    ]
+  },
+  "0U": {
+    "atoms": [
+      {
+        "name": "OP3",
+        "element": "O"
+      },
+      {
+        "name": "P",
+        "element": "P"
+      },
+      {
+        "name": "OP1",
+        "element": "O"
+      },
+      {
+        "name": "OP2",
+        "element": "O"
+      },
+      {
+        "name": "O5'",
+        "element": "O"
+      },
+      {
+        "name": "C5'",
+        "element": "C"
+      },
+      {
+        "name": "C4'",
+        "element": "C"
+      },
+      {
+        "name": "O4'",
+        "element": "O"
+      },
+      {
+        "name": "C3'",
+        "element": "C"
+      },
+      {
+        "name": "O3'",
+        "element": "O"
+      },
+      {
+        "name": "C2'",
+        "element": "C"
+      },
+      {
+        "name": "O2'",
+        "element": "O"
+      },
+      {
+        "name": "C1'",
+        "element": "C"
+      },
+      {
+        "name": "N1",
+        "element": "N"
+      },
+      {
+        "name": "C2",
+        "element": "C"
+      },
+      {
+        "name": "O2",
+        "element": "O"
+      },
+      {
+        "name": "N3",
+        "element": "N"
+      },
+      {
+        "name": "C4",
+        "element": "C"
+      },
+      {
+        "name": "O4",
+        "element": "O"
+      },
+      {
+        "name": "C5",
+        "element": "C"
+      },
+      {
+        "name": "C6",
+        "element": "C"
+      }
+    ],
+    "bonds": [
+      {
+        "atoms": [
+          "OP3",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP1",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP2",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "O5'",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "C5'",
+          "O5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "C5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "C4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "O3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C2'",
+          "C3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C2'",
+          "O2'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "C2'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C6",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "O2"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N3"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N3"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "O4"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "atoms": [
+          "C5",
+          "C6"
+        ]
+      }
+    ]
+  },
+  "5CM": {
+    "atoms": [
+      {
+        "name": "N1",
+        "element": "N"
+      },
+      {
+        "name": "C2",
+        "element": "C"
+      },
+      {
+        "name": "N3",
+        "element": "N"
+      },
+      {
+        "name": "C4",
+        "element": "C"
+      },
+      {
+        "name": "C5",
+        "element": "C"
+      },
+      {
+        "name": "C5A",
+        "element": "C"
+      },
+      {
+        "name": "C6",
+        "element": "C"
+      },
+      {
+        "name": "O2",
+        "element": "O"
+      },
+      {
+        "name": "N4",
+        "element": "N"
+      },
+      {
+        "name": "C1'",
+        "element": "C"
+      },
+      {
+        "name": "C2'",
+        "element": "C"
+      },
+      {
+        "name": "C3'",
+        "element": "C"
+      },
+      {
+        "name": "C4'",
+        "element": "C"
+      },
+      {
+        "name": "O4'",
+        "element": "O"
+      },
+      {
+        "name": "O3'",
+        "element": "O"
+      },
+      {
+        "name": "C5'",
+        "element": "C"
+      },
+      {
+        "name": "O5'",
+        "element": "O"
+      },
+      {
+        "name": "P",
+        "element": "P"
+      },
+      {
+        "name": "OP1",
+        "element": "O"
+      },
+      {
+        "name": "OP2",
+        "element": "O"
+      },
+      {
+        "name": "OP3",
+        "element": "O"
+      }
+    ],
+    "bonds": [
+      {
+        "atoms": [
+          "C2",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C6",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N3"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "O2"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N3"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N4"
+        ]
+      },
+      {
+        "atoms": [
+          "C5",
+          "C5A"
+        ]
+      },
+      {
+        "atoms": [
+          "C5",
+          "C6"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "C2'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C2'",
+          "C3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "C4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "O3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "C5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C5'",
+          "O5'"
+        ]
+      },
+      {
+        "atoms": [
+          "O5'",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP1",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP2",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP3",
+          "P"
+        ]
+      }
+    ]
+  },
+  "G": {
+    "atoms": [
+      {
+        "name": "OP3",
+        "element": "O"
+      },
+      {
+        "name": "P",
+        "element": "P"
+      },
+      {
+        "name": "OP1",
+        "element": "O"
+      },
+      {
+        "name": "OP2",
+        "element": "O"
+      },
+      {
+        "name": "O5'",
+        "element": "O"
+      },
+      {
+        "name": "C5'",
+        "element": "C"
+      },
+      {
+        "name": "C4'",
+        "element": "C"
+      },
+      {
+        "name": "O4'",
+        "element": "O"
+      },
+      {
+        "name": "C3'",
+        "element": "C"
+      },
+      {
+        "name": "O3'",
+        "element": "O"
+      },
+      {
+        "name": "C2'",
+        "element": "C"
+      },
+      {
+        "name": "O2'",
+        "element": "O"
+      },
+      {
+        "name": "C1'",
+        "element": "C"
+      },
+      {
+        "name": "N9",
+        "element": "N"
+      },
+      {
+        "name": "C8",
+        "element": "C"
+      },
+      {
+        "name": "N7",
+        "element": "N"
+      },
+      {
+        "name": "C5",
+        "element": "C"
+      },
+      {
+        "name": "C6",
+        "element": "C"
+      },
+      {
+        "name": "O6",
+        "element": "O"
+      },
+      {
+        "name": "N1",
+        "element": "N"
+      },
+      {
+        "name": "C2",
+        "element": "C"
+      },
+      {
+        "name": "N2",
+        "element": "N"
+      },
+      {
+        "name": "N3",
+        "element": "N"
+      },
+      {
+        "name": "C4",
+        "element": "C"
+      }
+    ],
+    "bonds": [
+      {
+        "atoms": [
+          "OP3",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP1",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP2",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "O5'",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "C5'",
+          "O5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "C5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "C4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "O3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C2'",
+          "C3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C2'",
+          "O2'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "C2'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "N9"
+        ]
+      },
+      {
+        "atoms": [
+          "C8",
+          "N9"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N9"
+        ]
+      },
+      {
+        "atoms": [
+          "C8",
+          "N7"
+        ]
+      },
+      {
+        "atoms": [
+          "C5",
+          "N7"
+        ]
+      },
+      {
+        "atoms": [
+          "C5",
+          "C6"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "atoms": [
+          "C6",
+          "O6"
+        ]
+      },
+      {
+        "atoms": [
+          "C6",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N2"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N3"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N3"
+        ]
+      }
+    ]
+  },
+  "DC": {
+    "atoms": [
+      {
+        "name": "OP3",
+        "element": "O"
+      },
+      {
+        "name": "P",
+        "element": "P"
+      },
+      {
+        "name": "OP1",
+        "element": "O"
+      },
+      {
+        "name": "OP2",
+        "element": "O"
+      },
+      {
+        "name": "O5'",
+        "element": "O"
+      },
+      {
+        "name": "C5'",
+        "element": "C"
+      },
+      {
+        "name": "C4'",
+        "element": "C"
+      },
+      {
+        "name": "O4'",
+        "element": "O"
+      },
+      {
+        "name": "C3'",
+        "element": "C"
+      },
+      {
+        "name": "O3'",
+        "element": "O"
+      },
+      {
+        "name": "C2'",
+        "element": "C"
+      },
+      {
+        "name": "C1'",
+        "element": "C"
+      },
+      {
+        "name": "N1",
+        "element": "N"
+      },
+      {
+        "name": "C2",
+        "element": "C"
+      },
+      {
+        "name": "O2",
+        "element": "O"
+      },
+      {
+        "name": "N3",
+        "element": "N"
+      },
+      {
+        "name": "C4",
+        "element": "C"
+      },
+      {
+        "name": "N4",
+        "element": "N"
+      },
+      {
+        "name": "C5",
+        "element": "C"
+      },
+      {
+        "name": "C6",
+        "element": "C"
+      }
+    ],
+    "bonds": [
+      {
+        "atoms": [
+          "OP3",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP1",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "OP2",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "O5'",
+          "P"
+        ]
+      },
+      {
+        "atoms": [
+          "C5'",
+          "O5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "C5'"
+        ]
+      },
+      {
+        "atoms": [
+          "C4'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "C4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "O4'"
+        ]
+      },
+      {
+        "atoms": [
+          "C3'",
+          "O3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C2'",
+          "C3'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "C2'"
+        ]
+      },
+      {
+        "atoms": [
+          "C1'",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C6",
+          "N1"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "O2"
+        ]
+      },
+      {
+        "atoms": [
+          "C2",
+          "N3"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N3"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "N4"
+        ]
+      },
+      {
+        "atoms": [
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "atoms": [
+          "C5",
+          "C6"
+        ]
+      }
+    ]
+  }
+}

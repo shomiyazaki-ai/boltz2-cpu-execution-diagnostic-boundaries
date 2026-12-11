@@ -1,0 +1,9 @@
+{
+  "technical_output_complete": "FAIL",
+  "chemical_geometry_eligibility": "NOT_ASSESSED",
+  "science_review": "PENDING",
+  "errors": [
+    "ValueError: incomplete/unexpected writer files: ['H_OH_model_0.cif', 'confidence_H_OH_model_0.json', 'pae_H_OH_model_0.npz', 'pde_H_OH_model_0.npz', 'plddt_H_OH_model_0.npz']"
+  ],
+  "files": []
+}

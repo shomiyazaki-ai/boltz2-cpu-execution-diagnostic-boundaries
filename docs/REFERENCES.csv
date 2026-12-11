@@ -1,0 +1,24 @@
+id,kind,date_or_version,url,access_scope,observation,limitation
+GH710,issue,2026-10-19,https://github.com/jwohlwend/boltz/issues/710,body/metadata; selected discussion,"D-valine cyclic hexapeptide; open; GPU, Boltz 2.2.0, D-Val and backbone geometry",reported case; no causal attribution to these records
+GH589,issue,2025-10-06,https://github.com/jwohlwend/boltz/issues/589,body/metadata; selected discussion,CCD ligands wrong isoforms; closed/not planned 2026-09-03; SAM/CIP and input representation,reported case; no causal attribution to these records
+GH653,issue,2026-03-06,https://github.com/jwohlwend/boltz/issues/653,body/metadata; selected discussion,CPU distorted structures; closed/completed 2026-05-29; CPU defects; Ubuntu v2.2.1,reported case; no causal attribution to these records
+GH662,issue,2026-03-20,https://github.com/jwohlwend/boltz/issues/662,body/metadata; selected discussion,CPU autocast bug; closed/completed 2026-05-29; bf16 mixed precision device mismatch,reported case; no causal attribution to these records
+GH428,issue,2025-06-29,https://github.com/jwohlwend/boltz/issues/428,body/metadata; selected discussion,use_potentials dtype; closed/not planned 2026-08-06; runtime dtype mismatch,reported case; no causal attribution to these records
+GH518,issue,2025-07-31,https://github.com/jwohlwend/boltz/issues/518,body/metadata; selected discussion,modified residue geometry; open; modified serine Apple Silicon,reported case; no causal attribution to these records
+GH304,issue,2025-06-07,https://github.com/jwohlwend/boltz/issues/304,body/metadata; selected discussion,chirality restraint; closed/not planned 2026-02-22; ligand stereochemistry,reported case; no causal attribution to these records
+GH670,PR,2026-05-29,https://github.com/jwohlwend/boltz/pull/670,body/metadata,merged device-specific autocast fix,main merge not proof fixed tag contains fix
+BOLTZ,source,v2.2.1,https://github.com/jwohlwend/boltz/tree/cb04aeccdd480fd4db707f0bbafde538397fa2ac,"20 path identity (16 archived, 4 historical hash)",fixed official source,not full environment
+DOC,documentation,v2.2.1,https://github.com/jwohlwend/boltz/blob/v2.2.1/docs/prediction.md,relevant sections,use_potentials default false,not efficacy evidence
+B2,paper,as published,https://doi.org/10.1101/2025.06.14.659707,relevant indexed abstract/text; full-text coverage varies,Boltz-2 and steering,not exhaustive full text/SI/dataset audit
+B1,paper,as published,https://doi.org/10.1101/2024.11.19.624167,relevant indexed abstract/text; full-text coverage varies,Boltz-1 and steering,not exhaustive full text/SI/dataset audit
+AF3,paper,as published,https://doi.org/10.1038/s41586-024-07487-w,relevant indexed abstract/text; full-text coverage varies,cofolding limitations,not exhaustive full text/SI/dataset audit
+PB,paper,as published,https://doi.org/10.1039/D3SC04185A,relevant indexed abstract/text; full-text coverage varies,physical validity separate from similarity,not exhaustive full text/SI/dataset audit
+RNAQC,paper,as published,https://doi.org/10.1261/rna.078685.121,relevant indexed abstract/text; full-text coverage varies,RNA geometry evaluation,not exhaustive full text/SI/dataset audit
+CASP16,paper,as published,https://doi.org/10.1002/prot.70052,relevant indexed abstract/text; full-text coverage varies,RNA stereochemical defects,not exhaustive full text/SI/dataset audit
+STEREO,paper,as published,https://doi.org/10.1021/acsomega.5c07675,relevant indexed abstract/text; full-text coverage varies,AF3/Boltz-1 ligand constraints,not exhaustive full text/SI/dataset audit
+MODNAP,paper,as published,https://doi.org/10.1093/nar/gkag999,relevant indexed abstract/text; full-text coverage varies,6ZW3 AF3 reported RMSD 4.89 TM .23 INF_all 0,not exhaustive full text/SI/dataset audit
+RNALIMIT,paper,as published,https://doi.org/10.1093/nar/gkag813,relevant indexed abstract/text; full-text coverage varies,RNA prediction limitations,not exhaustive full text/SI/dataset audit
+MIRROR,paper,as published,https://doi.org/10.1021/acs.jctc.6c01864,relevant indexed abstract/text; full-text coverage varies,"force-field chirality, not Boltz",not exhaustive full text/SI/dataset audit
+PDB6ZW3,PDB,6ZW3,https://pdbj.org/mine/summary/6zw3,entry metadata,same L-type sequences/CCD in racemic entry,not identical prediction assembly
+MODNAPREPO,repository,2026-12-11 retrieval,https://github.com/mcshanlab/Fu-et-al_MODNAP_2026,README and MODNAP directory listing,raw and AF3 data locations,no AF3 coordinates recomputed
+WINJOB,official API,retrieved 2026-12-11,https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_extended_limit_information,relevant docs,job memory limit/peak semantics,not RSS comparison

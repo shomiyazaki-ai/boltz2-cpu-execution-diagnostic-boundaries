@@ -1,0 +1,8 @@
+quantity,value,denominator_or_unit
+H_expected,63,63
+L_expected,0,64
+L_D_fixture,64,64
+actual_L_N1,0.6269911376566655,angstrom
+artificial_compression,0.626983642578125,angstrom
+effective_lower,1.4707649499177933,angstrom
+effective_upper,1.9134834855794907,angstrom

@@ -1,0 +1,23 @@
+{
+  "status": "REAL_OUTPUT_QC_FAILED",
+  "real_load": "RETURNED",
+  "real_predict": "RETURNED",
+  "stop_reason": null,
+  "job_cap_bytes": 6442450944,
+  "job_readback_final": {
+    "requested_cap_bytes": 6442450944,
+    "job_memory_limit_bytes": 6442450944,
+    "limit_flags": 8704,
+    "kill_on_close": true,
+    "breakaway_allowed": false,
+    "job_handle_inheritable": false,
+    "job_peak_bytes": 5726195712,
+    "accounting": {
+      "total_processes": 2,
+      "active_processes": 0,
+      "terminated_by_limit": 0
+    }
+  },
+  "exit_code": 0,
+  "exit_after_cleanup": 0
+}

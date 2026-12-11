@@ -1,0 +1,12 @@
+{
+  "status": "REAL_OUTPUT_QC_FAILED",
+  "attempt_consumed": true,
+  "real_load": "RETURNED",
+  "real_predict": "RETURNED",
+  "science_review": "PENDING",
+  "release_manifest_sha256": "683ff7e96e72dfcf0589b82b188472831eb08f5ac6469ccf921468e971addc3d",
+  "reviewed_validation_sha256": "a9a49e47224e6ca9c9a1709054b446514bca31a4de1934d2b561b9292fc8a46b",
+  "stop_reason": null,
+  "cleanup_errors": [],
+  "post_errors": []
+}

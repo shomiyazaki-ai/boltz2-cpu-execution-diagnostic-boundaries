@@ -1,0 +1,6360 @@
+[
+  {
+    "feature_index": 0,
+    "structure_index": 0,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -2.357164144515991,
+      2.6662325859069824,
+      -1.5827727317810059
+    ]
+  },
+  {
+    "feature_index": 1,
+    "structure_index": 1,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -2.1298739910125732,
+      1.2841449975967407,
+      -1.5846307277679443
+    ]
+  },
+  {
+    "feature_index": 2,
+    "structure_index": 2,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -0.7282832860946655,
+      0.9898816347122192,
+      -1.03651762008667
+    ]
+  },
+  {
+    "feature_index": 3,
+    "structure_index": 3,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -0.6214529275894165,
+      1.5075970888137817,
+      0.27481985092163086
+    ]
+  },
+  {
+    "feature_index": 4,
+    "structure_index": 4,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -0.44005292654037476,
+      -0.5152958631515503,
+      -1.009735345840454
+    ]
+  },
+  {
+    "feature_index": 5,
+    "structure_index": 5,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      0.9099993705749512,
+      -0.7544654607772827,
+      -1.3204247951507568
+    ]
+  },
+  {
+    "feature_index": 6,
+    "structure_index": 6,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -0.7189083099365234,
+      -0.8712260723114014,
+      0.42743587493896484
+    ]
+  },
+  {
+    "feature_index": 7,
+    "structure_index": 7,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "O2'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      0.09289991855621338,
+      -1.9208496809005737,
+      0.8870155811309814
+    ]
+  },
+  {
+    "feature_index": 8,
+    "structure_index": 8,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -0.39840978384017944,
+      0.42678773403167725,
+      1.1532615423202515
+    ]
+  },
+  {
+    "feature_index": 9,
+    "structure_index": 9,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "N9",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -1.2253477573394775,
+      0.5782533884048462,
+      2.3484296798706055
+    ]
+  },
+  {
+    "feature_index": 10,
+    "structure_index": 10,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "C8",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -2.6169543266296387,
+      0.9283447265625,
+      2.388381242752075
+    ]
+  },
+  {
+    "feature_index": 11,
+    "structure_index": 11,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "N7",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -3.2267415523529053,
+      0.5315899848937988,
+      3.467670202255249
+    ]
+  },
+  {
+    "feature_index": 12,
+    "structure_index": 12,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -2.2158594131469727,
+      -0.14099645614624023,
+      4.209630012512207
+    ]
+  },
+  {
+    "feature_index": 13,
+    "structure_index": 13,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -2.350811004638672,
+      -0.9218409061431885,
+      5.4329833984375
+    ]
+  },
+  {
+    "feature_index": 14,
+    "structure_index": 14,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "O6",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -3.435861349105835,
+      -0.9746854305267334,
+      6.069336414337158
+    ]
+  },
+  {
+    "feature_index": 15,
+    "structure_index": 15,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -1.1892650127410889,
+      -1.6394121646881104,
+      5.877206802368164
+    ]
+  },
+  {
+    "feature_index": 16,
+    "structure_index": 16,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      0.025497913360595703,
+      -1.5833109617233276,
+      5.092440605163574
+    ]
+  },
+  {
+    "feature_index": 17,
+    "structure_index": 17,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "N2",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      1.1780591011047363,
+      -2.3127293586730957,
+      5.510554313659668
+    ]
+  },
+  {
+    "feature_index": 18,
+    "structure_index": 18,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      0.07110095024108887,
+      -0.8734904527664185,
+      3.9943342208862305
+    ]
+  },
+  {
+    "feature_index": 19,
+    "structure_index": 19,
+    "chain": "A",
+    "position": 1,
+    "ccd": "GMP",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 0,
+    "ref_pos": [
+      -1.0796990394592285,
+      -0.13109469413757324,
+      3.5646092891693115
+    ]
+  },
+  {
+    "feature_index": 20,
+    "structure_index": 20,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      1.4346747398376465,
+      5.215665817260742,
+      0.7164739370346069
+    ]
+  },
+  {
+    "feature_index": 21,
+    "structure_index": 21,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      1.791473150253296,
+      5.195650100708008,
+      2.1853718757629395
+    ]
+  },
+  {
+    "feature_index": 22,
+    "structure_index": 22,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      -0.24276775121688843,
+      5.0558319091796875,
+      0.5525268316268921
+    ]
+  },
+  {
+    "feature_index": 23,
+    "structure_index": 23,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      2.2216796875,
+      3.9192726612091064,
+      -0.06198775768280029
+    ]
+  },
+  {
+    "feature_index": 24,
+    "structure_index": 24,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      1.8868458271026611,
+      3.957132577896118,
+      -1.429041862487793
+    ]
+  },
+  {
+    "feature_index": 25,
+    "structure_index": 25,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      2.5655059814453125,
+      2.785667896270752,
+      -2.1434166431427
+    ]
+  },
+  {
+    "feature_index": 26,
+    "structure_index": 26,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      2.0883586406707764,
+      1.565691351890564,
+      -1.620453119277954
+    ]
+  },
+  {
+    "feature_index": 27,
+    "structure_index": 27,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      2.2889528274536133,
+      2.8010759353637695,
+      -3.6472420692443848
+    ]
+  },
+  {
+    "feature_index": 28,
+    "structure_index": 28,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      3.1938376426696777,
+      3.592869281768799,
+      -4.382556915283203
+    ]
+  },
+  {
+    "feature_index": 29,
+    "structure_index": 29,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      2.3335843086242676,
+      1.333607792854309,
+      -4.0130391120910645
+    ]
+  },
+  {
+    "feature_index": 30,
+    "structure_index": 30,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "O2'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      3.595240592956543,
+      0.938992977142334,
+      -4.502801895141602
+    ]
+  },
+  {
+    "feature_index": 31,
+    "structure_index": 31,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      2.002901315689087,
+      0.636351466178894,
+      -2.682779550552368
+    ]
+  },
+  {
+    "feature_index": 32,
+    "structure_index": 32,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "N9",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      0.6574167013168335,
+      0.060549259185791016,
+      -2.7096915245056152
+    ]
+  },
+  {
+    "feature_index": 33,
+    "structure_index": 33,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "C8",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      -0.5796452164649963,
+      0.7843506932258606,
+      -2.902738332748413
+    ]
+  },
+  {
+    "feature_index": 34,
+    "structure_index": 34,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "N7",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      -1.645634651184082,
+      0.20748800039291382,
+      -2.411609649658203
+    ]
+  },
+  {
+    "feature_index": 35,
+    "structure_index": 35,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      -1.177243947982788,
+      -0.990856409072876,
+      -1.8113057613372803
+    ]
+  },
+  {
+    "feature_index": 36,
+    "structure_index": 36,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      -1.8180522918701172,
+      -1.8807339668273926,
+      -1.0552994012832642
+    ]
+  },
+  {
+    "feature_index": 37,
+    "structure_index": 37,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "N6",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      -3.222606658935547,
+      -1.7957751750946045,
+      -0.8144223690032959
+    ]
+  },
+  {
+    "feature_index": 38,
+    "structure_index": 38,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      -1.0274126529693604,
+      -2.9314653873443604,
+      -0.45311224460601807
+    ]
+  },
+  {
+    "feature_index": 39,
+    "structure_index": 39,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      0.2752843499183655,
+      -2.9806792736053467,
+      -0.6127711534500122
+    ]
+  },
+  {
+    "feature_index": 40,
+    "structure_index": 40,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      0.9565734267234802,
+      -1.9750564098358154,
+      -1.3997468948364258
+    ]
+  },
+  {
+    "feature_index": 41,
+    "structure_index": 41,
+    "chain": "A",
+    "position": 2,
+    "ccd": "A",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 1,
+    "ref_pos": [
+      0.2268921136856079,
+      -1.0692462921142578,
+      -1.9759340286254883
+    ]
+  },
+  {
+    "feature_index": 42,
+    "structure_index": 42,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      0.4469102621078491,
+      -5.2941508293151855,
+      1.2275985479354858
+    ]
+  },
+  {
+    "feature_index": 43,
+    "structure_index": 43,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      1.8581113815307617,
+      -5.193925380706787,
+      1.7628087997436523
+    ]
+  },
+  {
+    "feature_index": 44,
+    "structure_index": 44,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      0.387279748916626,
+      -4.6339874267578125,
+      -0.33005285263061523
+    ]
+  },
+  {
+    "feature_index": 45,
+    "structure_index": 45,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -0.631883978843689,
+      -4.470440864562988,
+      2.2607297897338867
+    ]
+  },
+  {
+    "feature_index": 46,
+    "structure_index": 46,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -0.2823932468891144,
+      -3.1058151721954346,
+      2.2708799839019775
+    ]
+  },
+  {
+    "feature_index": 47,
+    "structure_index": 47,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -1.2637921571731567,
+      -2.3327648639678955,
+      3.1604251861572266
+    ]
+  },
+  {
+    "feature_index": 48,
+    "structure_index": 48,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -0.8042489290237427,
+      -1.002472996711731,
+      3.3022282123565674
+    ]
+  },
+  {
+    "feature_index": 49,
+    "structure_index": 49,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -2.683804988861084,
+      -2.3189847469329834,
+      2.5704150199890137
+    ]
+  },
+  {
+    "feature_index": 50,
+    "structure_index": 50,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -3.65234112739563,
+      -2.568826675415039,
+      3.5639848709106445
+    ]
+  },
+  {
+    "feature_index": 51,
+    "structure_index": 51,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -2.799987316131592,
+      -0.9248000979423523,
+      1.9991579055786133
+    ]
+  },
+  {
+    "feature_index": 52,
+    "structure_index": 52,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "O2'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -4.100780010223389,
+      -0.40667739510536194,
+      2.103419780731201
+    ]
+  },
+  {
+    "feature_index": 53,
+    "structure_index": 53,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -1.8260595798492432,
+      -0.13625723123550415,
+      2.8604965209960938
+    ]
+  },
+  {
+    "feature_index": 54,
+    "structure_index": 54,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "N9",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -1.2502411603927612,
+      0.9812894463539124,
+      2.1139442920684814
+    ]
+  },
+  {
+    "feature_index": 55,
+    "structure_index": 55,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "C8",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -1.9155853986740112,
+      2.229367971420288,
+      1.8261274099349976
+    ]
+  },
+  {
+    "feature_index": 56,
+    "structure_index": 56,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "N7",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -1.435053825378418,
+      2.8928728103637695,
+      0.8063650727272034
+    ]
+  },
+  {
+    "feature_index": 57,
+    "structure_index": 57,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -0.37234294414520264,
+      2.0922579765319824,
+      0.3076843023300171
+    ]
+  },
+  {
+    "feature_index": 58,
+    "structure_index": 58,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      0.36379075050354004,
+      2.2295398712158203,
+      -0.7939256429672241
+    ]
+  },
+  {
+    "feature_index": 59,
+    "structure_index": 59,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "N6",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      0.24213528633117676,
+      3.367671489715576,
+      -1.647044062614441
+    ]
+  },
+  {
+    "feature_index": 60,
+    "structure_index": 60,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      1.2799081802368164,
+      1.157982349395752,
+      -1.1177486181259155
+    ]
+  },
+  {
+    "feature_index": 61,
+    "structure_index": 61,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      1.3527100086212158,
+      0.0761725902557373,
+      -0.3765143156051636
+    ]
+  },
+  {
+    "feature_index": 62,
+    "structure_index": 62,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      0.5092809200286865,
+      -0.07161974906921387,
+      0.7897852063179016
+    ]
+  },
+  {
+    "feature_index": 63,
+    "structure_index": 63,
+    "chain": "A",
+    "position": 3,
+    "ccd": "A",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 2,
+    "ref_pos": [
+      -0.2700616121292114,
+      0.9198786616325378,
+      1.0952844619750977
+    ]
+  },
+  {
+    "feature_index": 64,
+    "structure_index": 64,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -1.9134865999221802,
+      -2.2935218811035156,
+      2.8734495639801025
+    ]
+  },
+  {
+    "feature_index": 65,
+    "structure_index": 65,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -1.580043077468872,
+      -2.238882064819336,
+      4.348273277282715
+    ]
+  },
+  {
+    "feature_index": 66,
+    "structure_index": 66,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -2.676114797592163,
+      -0.8549200296401978,
+      2.4092977046966553
+    ]
+  },
+  {
+    "feature_index": 67,
+    "structure_index": 67,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -0.49375998973846436,
+      -2.521165370941162,
+      1.9565255641937256
+    ]
+  },
+  {
+    "feature_index": 68,
+    "structure_index": 68,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      0.3829275667667389,
+      -1.450046420097351,
+      2.2176547050476074
+    ]
+  },
+  {
+    "feature_index": 69,
+    "structure_index": 69,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      1.599137544631958,
+      -1.559669017791748,
+      1.2859139442443848
+    ]
+  },
+  {
+    "feature_index": 70,
+    "structure_index": 70,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      1.1677567958831787,
+      -1.5533335208892822,
+      -0.057022035121917725
+    ]
+  },
+  {
+    "feature_index": 71,
+    "structure_index": 71,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      2.579625129699707,
+      -0.4055873155593872,
+      1.4817290306091309
+    ]
+  },
+  {
+    "feature_index": 72,
+    "structure_index": 72,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      3.885158061981201,
+      -0.8298982381820679,
+      1.180136799812317
+    ]
+  },
+  {
+    "feature_index": 73,
+    "structure_index": 73,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      2.089667797088623,
+      0.6036209464073181,
+      0.4673594832420349
+    ]
+  },
+  {
+    "feature_index": 74,
+    "structure_index": 74,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "O2'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      3.1269922256469727,
+      1.3734068870544434,
+      -0.09580926597118378
+    ]
+  },
+  {
+    "feature_index": 75,
+    "structure_index": 75,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      1.332755208015442,
+      -0.24478012323379517,
+      -0.5667079091072083
+    ]
+  },
+  {
+    "feature_index": 76,
+    "structure_index": 76,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "N9",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      0.023980528116226196,
+      0.34247711300849915,
+      -0.8602151870727539
+    ]
+  },
+  {
+    "feature_index": 77,
+    "structure_index": 77,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "C8",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -1.189538598060608,
+      -0.3645923137664795,
+      -1.1600477695465088
+    ]
+  },
+  {
+    "feature_index": 78,
+    "structure_index": 78,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "N7",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -2.0588958263397217,
+      0.3408961892127991,
+      -1.823653221130371
+    ]
+  },
+  {
+    "feature_index": 79,
+    "structure_index": 79,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -1.4143296480178833,
+      1.594298005104065,
+      -2.0149779319763184
+    ]
+  },
+  {
+    "feature_index": 80,
+    "structure_index": 80,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -1.8533248901367188,
+      2.7328708171844482,
+      -2.8121941089630127
+    ]
+  },
+  {
+    "feature_index": 81,
+    "structure_index": 81,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "O6",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -2.988598108291626,
+      2.7633216381073,
+      -3.355609178543091
+    ]
+  },
+  {
+    "feature_index": 82,
+    "structure_index": 82,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -0.9264657497406006,
+      3.819580078125,
+      -2.958281993865967
+    ]
+  },
+  {
+    "feature_index": 83,
+    "structure_index": 83,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      0.38257357478141785,
+      3.725161075592041,
+      -2.3483943939208984
+    ]
+  },
+  {
+    "feature_index": 84,
+    "structure_index": 84,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "N2",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      1.3206862211227417,
+      4.7882771492004395,
+      -2.50628924369812
+    ]
+  },
+  {
+    "feature_index": 85,
+    "structure_index": 85,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      0.7152695655822754,
+      2.6649348735809326,
+      -1.6579476594924927
+    ]
+  },
+  {
+    "feature_index": 86,
+    "structure_index": 86,
+    "chain": "A",
+    "position": 4,
+    "ccd": "G",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 3,
+    "ref_pos": [
+      -0.22021037340164185,
+      1.5900218486785889,
+      -1.4853986501693726
+    ]
+  },
+  {
+    "feature_index": 87,
+    "structure_index": 87,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      -0.9893176555633545,
+      0.6495078802108765,
+      4.341765403747559
+    ]
+  },
+  {
+    "feature_index": 88,
+    "structure_index": 88,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      -1.9872987270355225,
+      1.2702404260635376,
+      5.292739391326904
+    ]
+  },
+  {
+    "feature_index": 89,
+    "structure_index": 89,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      -1.6259490251541138,
+      -0.7974164485931396,
+      3.73408842086792
+    ]
+  },
+  {
+    "feature_index": 90,
+    "structure_index": 90,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      -0.6979361772537231,
+      1.7365654706954956,
+      3.0620856285095215
+    ]
+  },
+  {
+    "feature_index": 91,
+    "structure_index": 91,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      0.25745758414268494,
+      1.1603410243988037,
+      2.202697277069092
+    ]
+  },
+  {
+    "feature_index": 92,
+    "structure_index": 92,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      0.5076639652252197,
+      2.096869468688965,
+      1.0168434381484985
+    ]
+  },
+  {
+    "feature_index": 93,
+    "structure_index": 93,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      1.5072977542877197,
+      1.5517868995666504,
+      0.18356835842132568
+    ]
+  },
+  {
+    "feature_index": 94,
+    "structure_index": 94,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      -0.749130129814148,
+      2.310514450073242,
+      0.17134881019592285
+    ]
+  },
+  {
+    "feature_index": 95,
+    "structure_index": 95,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      -1.583765983581543,
+      3.343895196914673,
+      0.6420501470565796
+    ]
+  },
+  {
+    "feature_index": 96,
+    "structure_index": 96,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      -0.18278953433036804,
+      2.5743401050567627,
+      -1.2047150135040283
+    ]
+  },
+  {
+    "feature_index": 97,
+    "structure_index": 97,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "O2'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      -0.017959803342819214,
+      3.949650287628174,
+      -1.4661955833435059
+    ]
+  },
+  {
+    "feature_index": 98,
+    "structure_index": 98,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      1.1690034866333008,
+      1.8447872400283813,
+      -1.158933401107788
+    ]
+  },
+  {
+    "feature_index": 99,
+    "structure_index": 99,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "N9",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      1.1099764108657837,
+      0.600439190864563,
+      -1.9253180027008057
+    ]
+  },
+  {
+    "feature_index": 100,
+    "structure_index": 100,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "C8",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      0.42878666520118713,
+      -0.613853931427002,
+      -1.5406405925750732
+    ]
+  },
+  {
+    "feature_index": 101,
+    "structure_index": 101,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "N7",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      0.12043264508247375,
+      -1.4135985374450684,
+      -2.528529644012451
+    ]
+  },
+  {
+    "feature_index": 102,
+    "structure_index": 102,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      0.5826416015625,
+      -0.7550802230834961,
+      -3.6997857093811035
+    ]
+  },
+  {
+    "feature_index": 103,
+    "structure_index": 103,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      0.39611533284187317,
+      -1.0556939840316772,
+      -4.983914375305176
+    ]
+  },
+  {
+    "feature_index": 104,
+    "structure_index": 104,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "N6",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      -0.25613442063331604,
+      -2.258430004119873,
+      -5.391345024108887
+    ]
+  },
+  {
+    "feature_index": 105,
+    "structure_index": 105,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      0.8515149354934692,
+      -0.09396308660507202,
+      -5.9635772705078125
+    ]
+  },
+  {
+    "feature_index": 106,
+    "structure_index": 106,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      1.3859807252883911,
+      1.0491893291473389,
+      -5.599397659301758
+    ]
+  },
+  {
+    "feature_index": 107,
+    "structure_index": 107,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      1.5307238101959229,
+      1.3779042959213257,
+      -4.197409629821777
+    ]
+  },
+  {
+    "feature_index": 108,
+    "structure_index": 108,
+    "chain": "A",
+    "position": 5,
+    "ccd": "A",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 4,
+    "ref_pos": [
+      1.1718100309371948,
+      0.4795134663581848,
+      -3.332268238067627
+    ]
+  },
+  {
+    "feature_index": 109,
+    "structure_index": 109,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      4.716487407684326,
+      -1.9465643167495728,
+      -0.25720399618148804
+    ]
+  },
+  {
+    "feature_index": 110,
+    "structure_index": 110,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      4.926092624664307,
+      -3.4384548664093018,
+      -0.11791938543319702
+    ]
+  },
+  {
+    "feature_index": 111,
+    "structure_index": 111,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      5.131795883178711,
+      -1.4810901880264282,
+      -1.829134225845337
+    ]
+  },
+  {
+    "feature_index": 112,
+    "structure_index": 112,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      3.077483654022217,
+      -1.5608686208724976,
+      0.010972082614898682
+    ]
+  },
+  {
+    "feature_index": 113,
+    "structure_index": 113,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      2.7621097564697266,
+      -1.8396917581558228,
+      1.3552172183990479
+    ]
+  },
+  {
+    "feature_index": 114,
+    "structure_index": 114,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      1.27512788772583,
+      -1.5585466623306274,
+      1.6068975925445557
+    ]
+  },
+  {
+    "feature_index": 115,
+    "structure_index": 115,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      1.0047993659973145,
+      -0.19889745116233826,
+      1.327988624572754
+    ]
+  },
+  {
+    "feature_index": 116,
+    "structure_index": 116,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      0.36102622747421265,
+      -2.450490951538086,
+      0.7483568787574768
+    ]
+  },
+  {
+    "feature_index": 117,
+    "structure_index": 117,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      -0.6710232496261597,
+      -3.0187528133392334,
+      1.5229289531707764
+    ]
+  },
+  {
+    "feature_index": 118,
+    "structure_index": 118,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      -0.16923832893371582,
+      -1.4957963228225708,
+      -0.29591941833496094
+    ]
+  },
+  {
+    "feature_index": 119,
+    "structure_index": 119,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "O2'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      -1.494958758354187,
+      -1.7922383546829224,
+      -0.6512998938560486
+    ]
+  },
+  {
+    "feature_index": 120,
+    "structure_index": 120,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      -0.06131303310394287,
+      -0.14864733815193176,
+      0.40725958347320557
+    ]
+  },
+  {
+    "feature_index": 121,
+    "structure_index": 121,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "N9",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      0.1606379747390747,
+      0.9343195557594299,
+      -0.5507310628890991
+    ]
+  },
+  {
+    "feature_index": 122,
+    "structure_index": 122,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "C8",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      1.3225431442260742,
+      1.1133381128311157,
+      -1.3927733898162842
+    ]
+  },
+  {
+    "feature_index": 123,
+    "structure_index": 123,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "N7",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      1.53033447265625,
+      2.338310480117798,
+      -1.8012137413024902
+    ]
+  },
+  {
+    "feature_index": 124,
+    "structure_index": 124,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      0.4850587844848633,
+      3.106046676635742,
+      -1.2226474285125732
+    ]
+  },
+  {
+    "feature_index": 125,
+    "structure_index": 125,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      0.2904619574546814,
+      4.423578262329102,
+      -1.2110579013824463
+    ]
+  },
+  {
+    "feature_index": 126,
+    "structure_index": 126,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "N6",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      1.1353535652160645,
+      5.318725109100342,
+      -1.9341473579406738
+    ]
+  },
+  {
+    "feature_index": 127,
+    "structure_index": 127,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      -0.8022259473800659,
+      4.925624847412109,
+      -0.4073282480239868
+    ]
+  },
+  {
+    "feature_index": 128,
+    "structure_index": 128,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      -1.5474399328231812,
+      4.117212295532227,
+      0.31120485067367554
+    ]
+  },
+  {
+    "feature_index": 129,
+    "structure_index": 129,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      -1.2897275686264038,
+      2.69296932220459,
+      0.3176337480545044
+    ]
+  },
+  {
+    "feature_index": 130,
+    "structure_index": 130,
+    "chain": "A",
+    "position": 6,
+    "ccd": "A",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 5,
+    "ref_pos": [
+      -0.3361557722091675,
+      2.253782272338867,
+      -0.4455857276916504
+    ]
+  },
+  {
+    "feature_index": 131,
+    "structure_index": 131,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -5.086280345916748,
+      0.8427345752716064,
+      -3.9155259132385254
+    ]
+  },
+  {
+    "feature_index": 132,
+    "structure_index": 132,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -4.588921546936035,
+      -0.5299261808395386,
+      -4.312077522277832
+    ]
+  },
+  {
+    "feature_index": 133,
+    "structure_index": 133,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -6.381801128387451,
+      0.6870485544204712,
+      -2.8364791870117188
+    ]
+  },
+  {
+    "feature_index": 134,
+    "structure_index": 134,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -3.8229801654815674,
+      1.7343064546585083,
+      -3.196377754211426
+    ]
+  },
+  {
+    "feature_index": 135,
+    "structure_index": 135,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -3.4744129180908203,
+      1.111961007118225,
+      -1.9817484617233276
+    ]
+  },
+  {
+    "feature_index": 136,
+    "structure_index": 136,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -2.29463791847229,
+      1.85527765750885,
+      -1.3481569290161133
+    ]
+  },
+  {
+    "feature_index": 137,
+    "structure_index": 137,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -1.9793291091918945,
+      1.2721527814865112,
+      -0.10259467363357544
+    ]
+  },
+  {
+    "feature_index": 138,
+    "structure_index": 138,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -1.041704535484314,
+      1.808206558227539,
+      -2.2246296405792236
+    ]
+  },
+  {
+    "feature_index": 139,
+    "structure_index": 139,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -0.9882500171661377,
+      2.8264174461364746,
+      -3.1974782943725586
+    ]
+  },
+  {
+    "feature_index": 140,
+    "structure_index": 140,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      0.07617124915122986,
+      1.8856911659240723,
+      -1.210721731185913
+    ]
+  },
+  {
+    "feature_index": 141,
+    "structure_index": 141,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "O2'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      0.519679069519043,
+      3.20635986328125,
+      -0.9958720207214355
+    ]
+  },
+  {
+    "feature_index": 142,
+    "structure_index": 142,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -0.5729801654815674,
+      1.2982245683670044,
+      0.052345097064971924
+    ]
+  },
+  {
+    "feature_index": 143,
+    "structure_index": 143,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "N9",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -0.0888809859752655,
+      -0.05932021141052246,
+      0.2989739775657654
+    ]
+  },
+  {
+    "feature_index": 144,
+    "structure_index": 144,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "C8",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      -0.42497897148132324,
+      -1.2386711835861206,
+      -0.44731372594833374
+    ]
+  },
+  {
+    "feature_index": 145,
+    "structure_index": 145,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "N7",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      0.46615472435951233,
+      -2.183605670928955,
+      -0.36434000730514526
+    ]
+  },
+  {
+    "feature_index": 146,
+    "structure_index": 146,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      1.4803662300109863,
+      -1.6318919658660889,
+      0.4672231674194336
+    ]
+  },
+  {
+    "feature_index": 147,
+    "structure_index": 147,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      2.7964248657226562,
+      -2.174816608428955,
+      0.7799680233001709
+    ]
+  },
+  {
+    "feature_index": 148,
+    "structure_index": 148,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "O6",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      3.1364166736602783,
+      -3.334137201309204,
+      0.42576897144317627
+    ]
+  },
+  {
+    "feature_index": 149,
+    "structure_index": 149,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      3.6959707736968994,
+      -1.3217487335205078,
+      1.504120945930481
+    ]
+  },
+  {
+    "feature_index": 150,
+    "structure_index": 150,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      3.279221773147583,
+      0.019575953483581543,
+      1.85293710231781
+    ]
+  },
+  {
+    "feature_index": 151,
+    "structure_index": 151,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "N2",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      4.1745734214782715,
+      0.8854806423187256,
+      2.5485358238220215
+    ]
+  },
+  {
+    "feature_index": 152,
+    "structure_index": 152,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      2.087078809738159,
+      0.4477663040161133,
+      1.5254355669021606
+    ]
+  },
+  {
+    "feature_index": 153,
+    "structure_index": 153,
+    "chain": "A",
+    "position": 7,
+    "ccd": "G",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 6,
+    "ref_pos": [
+      1.1740573644638062,
+      -0.41479232907295227,
+      0.830695629119873
+    ]
+  },
+  {
+    "feature_index": 154,
+    "structure_index": 154,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      1.8694560527801514,
+      -8.065958976745605,
+      -0.9312361478805542
+    ]
+  },
+  {
+    "feature_index": 155,
+    "structure_index": 155,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      0.49854570627212524,
+      -8.59650993347168,
+      -1.2877525091171265
+    ]
+  },
+  {
+    "feature_index": 156,
+    "structure_index": 156,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      1.939239263534546,
+      -7.758698463439941,
+      0.732004702091217
+    ]
+  },
+  {
+    "feature_index": 157,
+    "structure_index": 157,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      2.193228006362915,
+      -6.64033317565918,
+      -1.8101097345352173
+    ]
+  },
+  {
+    "feature_index": 158,
+    "structure_index": 158,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      1.2527782917022705,
+      -5.662145137786865,
+      -1.431755781173706
+    ]
+  },
+  {
+    "feature_index": 159,
+    "structure_index": 159,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      1.5468056201934814,
+      -4.3542609214782715,
+      -2.1767590045928955
+    ]
+  },
+  {
+    "feature_index": 160,
+    "structure_index": 160,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      0.5002631545066833,
+      -3.4368627071380615,
+      -1.9235913753509521
+    ]
+  },
+  {
+    "feature_index": 161,
+    "structure_index": 161,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      2.8834750652313232,
+      -3.7328412532806396,
+      -1.7387055158615112
+    ]
+  },
+  {
+    "feature_index": 162,
+    "structure_index": 162,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      3.623030185699463,
+      -3.2766647338867188,
+      -2.848942279815674
+    ]
+  },
+  {
+    "feature_index": 163,
+    "structure_index": 163,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      2.4511830806732178,
+      -2.599546432495117,
+      -0.8374003767967224
+    ]
+  },
+  {
+    "feature_index": 164,
+    "structure_index": 164,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "O2'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      3.3036930561065674,
+      -1.4872915744781494,
+      -0.9239986538887024
+    ]
+  },
+  {
+    "feature_index": 165,
+    "structure_index": 165,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      1.0651973485946655,
+      -2.269552707672119,
+      -1.3688024282455444
+    ]
+  },
+  {
+    "feature_index": 166,
+    "structure_index": 166,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "N9",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      0.2050376534461975,
+      -1.750378131866455,
+      -0.3065398633480072
+    ]
+  },
+  {
+    "feature_index": 167,
+    "structure_index": 167,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "C8",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      0.25298255681991577,
+      -0.41257166862487793,
+      0.23308618366718292
+    ]
+  },
+  {
+    "feature_index": 168,
+    "structure_index": 168,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "N7",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      -0.2555851340293884,
+      -0.27802109718322754,
+      1.4307173490524292
+    ]
+  },
+  {
+    "feature_index": 169,
+    "structure_index": 169,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      -0.6886741518974304,
+      -1.5798265933990479,
+      1.8005253076553345
+    ]
+  },
+  {
+    "feature_index": 170,
+    "structure_index": 170,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      -1.1533527374267578,
+      -2.0333404541015625,
+      2.963574171066284
+    ]
+  },
+  {
+    "feature_index": 171,
+    "structure_index": 171,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "N6",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      -1.4019460678100586,
+      -1.1642882823944092,
+      4.068519592285156
+    ]
+  },
+  {
+    "feature_index": 172,
+    "structure_index": 172,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      -1.370609998703003,
+      -3.4585976600646973,
+      3.0810904502868652
+    ]
+  },
+  {
+    "feature_index": 173,
+    "structure_index": 173,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      -1.0829038619995117,
+      -4.27558708190918,
+      2.093773603439331
+    ]
+  },
+  {
+    "feature_index": 174,
+    "structure_index": 174,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      -0.5347893834114075,
+      -3.7652063369750977,
+      0.8558109402656555
+    ]
+  },
+  {
+    "feature_index": 175,
+    "structure_index": 175,
+    "chain": "A",
+    "position": 8,
+    "ccd": "A",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 7,
+    "ref_pos": [
+      -0.3936595320701599,
+      -2.479830026626587,
+      0.7478100061416626
+    ]
+  },
+  {
+    "feature_index": 176,
+    "structure_index": 176,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      3.1540403366088867,
+      -2.5484418869018555,
+      -4.91806173324585
+    ]
+  },
+  {
+    "feature_index": 177,
+    "structure_index": 177,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      4.65620231628418,
+      -2.4740233421325684,
+      -5.076293468475342
+    ]
+  },
+  {
+    "feature_index": 178,
+    "structure_index": 178,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      2.4573111534118652,
+      -1.1068321466445923,
+      -5.468630790710449
+    ]
+  },
+  {
+    "feature_index": 179,
+    "structure_index": 179,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      2.750253677368164,
+      -2.8153340816497803,
+      -3.282552719116211
+    ]
+  },
+  {
+    "feature_index": 180,
+    "structure_index": 180,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      3.203216552734375,
+      -1.7162445783615112,
+      -2.5267395973205566
+    ]
+  },
+  {
+    "feature_index": 181,
+    "structure_index": 181,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      2.8175692558288574,
+      -1.9131181240081787,
+      -1.057403564453125
+    ]
+  },
+  {
+    "feature_index": 182,
+    "structure_index": 182,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      3.320497512817383,
+      -0.8433455228805542,
+      -0.28760287165641785
+    ]
+  },
+  {
+    "feature_index": 183,
+    "structure_index": 183,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      1.3076611757278442,
+      -1.9831311702728271,
+      -0.8597093820571899
+    ]
+  },
+  {
+    "feature_index": 184,
+    "structure_index": 184,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      0.842200517654419,
+      -3.3028290271759033,
+      -0.9782699346542358
+    ]
+  },
+  {
+    "feature_index": 185,
+    "structure_index": 185,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      1.1357113122940063,
+      -1.4340564012527466,
+      0.5379253625869751
+    ]
+  },
+  {
+    "feature_index": 186,
+    "structure_index": 186,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "O2'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      1.1030335426330566,
+      -2.4529590606689453,
+      1.511662483215332
+    ]
+  },
+  {
+    "feature_index": 187,
+    "structure_index": 187,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      2.368401527404785,
+      -0.5370100736618042,
+      0.7110936641693115
+    ]
+  },
+  {
+    "feature_index": 188,
+    "structure_index": 188,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "N9",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      1.9997016191482544,
+      0.8743823766708374,
+      0.6108156442642212
+    ]
+  },
+  {
+    "feature_index": 189,
+    "structure_index": 189,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "C8",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      1.6201436519622803,
+      1.5784493684768677,
+      -0.5812821388244629
+    ]
+  },
+  {
+    "feature_index": 190,
+    "structure_index": 190,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "N7",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      0.8888976573944092,
+      2.6317083835601807,
+      -0.3581084907054901
+    ]
+  },
+  {
+    "feature_index": 191,
+    "structure_index": 191,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      0.7376853227615356,
+      2.6556057929992676,
+      1.0564696788787842
+    ]
+  },
+  {
+    "feature_index": 192,
+    "structure_index": 192,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      -0.11319351196289062,
+      3.518380880355835,
+      1.8665428161621094
+    ]
+  },
+  {
+    "feature_index": 193,
+    "structure_index": 193,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "O6",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      -0.7420856952667236,
+      4.487578868865967,
+      1.3663159608840942
+    ]
+  },
+  {
+    "feature_index": 194,
+    "structure_index": 194,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      -0.21129393577575684,
+      3.2068142890930176,
+      3.2646114826202393
+    ]
+  },
+  {
+    "feature_index": 195,
+    "structure_index": 195,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      0.4941244125366211,
+      2.0570015907287598,
+      3.788830041885376
+    ]
+  },
+  {
+    "feature_index": 196,
+    "structure_index": 196,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "N2",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      0.38216066360473633,
+      1.7218432426452637,
+      5.171016693115234
+    ]
+  },
+  {
+    "feature_index": 197,
+    "structure_index": 197,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      1.2282160520553589,
+      1.315324068069458,
+      2.9996347427368164
+    ]
+  },
+  {
+    "feature_index": 198,
+    "structure_index": 198,
+    "chain": "A",
+    "position": 9,
+    "ccd": "G",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 8,
+    "ref_pos": [
+      1.3544288873672485,
+      1.644417643547058,
+      1.6082112789154053
+    ]
+  },
+  {
+    "feature_index": 199,
+    "structure_index": 199,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -1.2796944379806519,
+      0.3788449168205261,
+      -0.1877272129058838
+    ]
+  },
+  {
+    "feature_index": 200,
+    "structure_index": 200,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -2.4364001750946045,
+      -0.2856793701648712,
+      0.3529055714607239
+    ]
+  },
+  {
+    "feature_index": 201,
+    "structure_index": 201,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -3.1045331954956055,
+      0.2817208170890808,
+      1.4807400703430176
+    ]
+  },
+  {
+    "feature_index": 202,
+    "structure_index": 202,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -2.680610179901123,
+      1.369621992111206,
+      2.0535757541656494
+    ]
+  },
+  {
+    "feature_index": 203,
+    "structure_index": 203,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -1.4593392610549927,
+      2.0621588230133057,
+      1.5460553169250488
+    ]
+  },
+  {
+    "feature_index": 204,
+    "structure_index": 204,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -0.8102925419807434,
+      1.5640604496002197,
+      0.47905558347702026
+    ]
+  },
+  {
+    "feature_index": 205,
+    "structure_index": 205,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "O2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -2.8644204139709473,
+      -1.3597047328948975,
+      -0.1469595730304718
+    ]
+  },
+  {
+    "feature_index": 206,
+    "structure_index": 206,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "N4",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -3.4040133953094482,
+      1.8797638416290283,
+      3.1779346466064453
+    ]
+  },
+  {
+    "feature_index": 207,
+    "structure_index": 207,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -0.5173976421356201,
+      -0.16646945476531982,
+      -1.3214893341064453
+    ]
+  },
+  {
+    "feature_index": 208,
+    "structure_index": 208,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      0.3702542781829834,
+      -1.314723014831543,
+      -0.879996657371521
+    ]
+  },
+  {
+    "feature_index": 209,
+    "structure_index": 209,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      0.45700860023498535,
+      -2.16788387298584,
+      -2.1208693981170654
+    ]
+  },
+  {
+    "feature_index": 210,
+    "structure_index": 210,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -0.7482461333274841,
+      -1.717573642730713,
+      -2.9670052528381348
+    ]
+  },
+  {
+    "feature_index": 211,
+    "structure_index": 211,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -1.386468529701233,
+      -0.6315114498138428,
+      -2.3271217346191406
+    ]
+  },
+  {
+    "feature_index": 212,
+    "structure_index": 212,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      1.6715776920318604,
+      -1.9618542194366455,
+      -2.803490400314331
+    ]
+  },
+  {
+    "feature_index": 213,
+    "structure_index": 213,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -1.7565195560455322,
+      -2.8579015731811523,
+      -3.1639606952667236
+    ]
+  },
+  {
+    "feature_index": 214,
+    "structure_index": 214,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -2.8184456825256348,
+      -2.4380037784576416,
+      -3.977912187576294
+    ]
+  },
+  {
+    "feature_index": 215,
+    "structure_index": 215,
+    "chain": "B",
+    "position": 1,
+    "ccd": "MCY",
+    "name": "C5A",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 9,
+    "ref_pos": [
+      -0.9498184323310852,
+      3.3068225383758545,
+      2.2214295864105225
+    ]
+  },
+  {
+    "feature_index": 216,
+    "structure_index": 216,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      4.848926544189453,
+      -0.38208696246147156,
+      -2.2106447219848633
+    ]
+  },
+  {
+    "feature_index": 217,
+    "structure_index": 217,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      4.4311981201171875,
+      -1.8293384313583374,
+      -2.065491199493408
+    ]
+  },
+  {
+    "feature_index": 218,
+    "structure_index": 218,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      4.901261806488037,
+      0.041778117418289185,
+      -3.8508644104003906
+    ]
+  },
+  {
+    "feature_index": 219,
+    "structure_index": 219,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      3.760612726211548,
+      0.6236362457275391,
+      -1.366147518157959
+    ]
+  },
+  {
+    "feature_index": 220,
+    "structure_index": 220,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      2.5101141929626465,
+      0.5743577480316162,
+      -2.0127322673797607
+    ]
+  },
+  {
+    "feature_index": 221,
+    "structure_index": 221,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      1.4832929372787476,
+      1.369078278541565,
+      -1.2000964879989624
+    ]
+  },
+  {
+    "feature_index": 222,
+    "structure_index": 222,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      0.24594900012016296,
+      1.3720440864562988,
+      -1.8725605010986328
+    ]
+  },
+  {
+    "feature_index": 223,
+    "structure_index": 223,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      1.263819932937622,
+      0.7817221879959106,
+      0.18724286556243896
+    ]
+  },
+  {
+    "feature_index": 224,
+    "structure_index": 224,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      2.1663825511932373,
+      1.3295385837554932,
+      1.1119803190231323
+    ]
+  },
+  {
+    "feature_index": 225,
+    "structure_index": 225,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -0.15184611082077026,
+      1.1870384216308594,
+      0.4914618730545044
+    ]
+  },
+  {
+    "feature_index": 226,
+    "structure_index": 226,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -0.7695451974868774,
+      1.3990111351013184,
+      -0.8895729780197144
+    ]
+  },
+  {
+    "feature_index": 227,
+    "structure_index": 227,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -1.7743159532546997,
+      0.35993918776512146,
+      -1.1725982427597046
+    ]
+  },
+  {
+    "feature_index": 228,
+    "structure_index": 228,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -3.171677827835083,
+      0.5993051528930664,
+      -0.9123934507369995
+    ]
+  },
+  {
+    "feature_index": 229,
+    "structure_index": 229,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "O2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -3.565487861633301,
+      1.7093689441680908,
+      -0.4629499316215515
+    ]
+  },
+  {
+    "feature_index": 230,
+    "structure_index": 230,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -4.121656894683838,
+      -0.4353269338607788,
+      -1.1648063659667969
+    ]
+  },
+  {
+    "feature_index": 231,
+    "structure_index": 231,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -3.669701337814331,
+      -1.7079670429229736,
+      -1.6277549266815186
+    ]
+  },
+  {
+    "feature_index": 232,
+    "structure_index": 232,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "O4",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -4.5082783699035645,
+      -2.615208148956299,
+      -1.8765223026275635
+    ]
+  },
+  {
+    "feature_index": 233,
+    "structure_index": 233,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -2.2230453491210938,
+      -1.9513802528381348,
+      -1.807867407798767
+    ]
+  },
+  {
+    "feature_index": 234,
+    "structure_index": 234,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "C7",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -1.738599181175232,
+      -3.290348529815674,
+      -2.2923800945281982
+    ]
+  },
+  {
+    "feature_index": 235,
+    "structure_index": 235,
+    "chain": "B",
+    "position": 2,
+    "ccd": "DT",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 10,
+    "ref_pos": [
+      -1.3488320112228394,
+      -0.9529705047607422,
+      -1.5991467237472534
+    ]
+  },
+  {
+    "feature_index": 236,
+    "structure_index": 236,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      1.5138154029846191,
+      -0.5291045904159546,
+      2.922236442565918
+    ]
+  },
+  {
+    "feature_index": 237,
+    "structure_index": 237,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      1.0344624519348145,
+      -0.39295417070388794,
+      4.350468635559082
+    ]
+  },
+  {
+    "feature_index": 238,
+    "structure_index": 238,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      3.183320999145508,
+      -0.2600642740726471,
+      2.871138334274292
+    ]
+  },
+  {
+    "feature_index": 239,
+    "structure_index": 239,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      0.7361453175544739,
+      0.6186058521270752,
+      1.928490161895752
+    ]
+  },
+  {
+    "feature_index": 240,
+    "structure_index": 240,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -0.6511064171791077,
+      0.37888944149017334,
+      1.9725239276885986
+    ]
+  },
+  {
+    "feature_index": 241,
+    "structure_index": 241,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -1.3588128089904785,
+      1.3369895219802856,
+      1.0065691471099854
+    ]
+  },
+  {
+    "feature_index": 242,
+    "structure_index": 242,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -0.8209421634674072,
+      1.1709638833999634,
+      -0.290515661239624
+    ]
+  },
+  {
+    "feature_index": 243,
+    "structure_index": 243,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -2.870971918106079,
+      1.078330397605896,
+      0.9639884829521179
+    ]
+  },
+  {
+    "feature_index": 244,
+    "structure_index": 244,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -3.60050892829895,
+      2.2835116386413574,
+      0.9555535912513733
+    ]
+  },
+  {
+    "feature_index": 245,
+    "structure_index": 245,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -3.054572105407715,
+      0.31880640983581543,
+      -0.32147216796875
+    ]
+  },
+  {
+    "feature_index": 246,
+    "structure_index": 246,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -1.8637597560882568,
+      0.7660764455795288,
+      -1.152259111404419
+    ]
+  },
+  {
+    "feature_index": 247,
+    "structure_index": 247,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -1.4125041961669922,
+      -0.3147471249103546,
+      -2.0419952869415283
+    ]
+  },
+  {
+    "feature_index": 248,
+    "structure_index": 248,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -1.9799904823303223,
+      -0.48066484928131104,
+      -3.3552191257476807
+    ]
+  },
+  {
+    "feature_index": 249,
+    "structure_index": 249,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "O2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -2.8349738121032715,
+      0.3306056261062622,
+      -3.8003323078155518
+    ]
+  },
+  {
+    "feature_index": 250,
+    "structure_index": 250,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -1.567295789718628,
+      -1.5874735116958618,
+      -4.162955284118652
+    ]
+  },
+  {
+    "feature_index": 251,
+    "structure_index": 251,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -0.7101231217384338,
+      -2.4621434211730957,
+      -3.7249088287353516
+    ]
+  },
+  {
+    "feature_index": 252,
+    "structure_index": 252,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "N4",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -0.3245217204093933,
+      -3.552157402038574,
+      -4.561816692352295
+    ]
+  },
+  {
+    "feature_index": 253,
+    "structure_index": 253,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -0.14015454053878784,
+      -2.339017868041992,
+      -2.3657612800598145
+    ]
+  },
+  {
+    "feature_index": 254,
+    "structure_index": 254,
+    "chain": "B",
+    "position": 3,
+    "ccd": "DC",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 11,
+    "ref_pos": [
+      -0.48840999603271484,
+      -1.3182388544082642,
+      -1.5774304866790771
+    ]
+  },
+  {
+    "feature_index": 255,
+    "structure_index": 255,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      3.1790287494659424,
+      -2.3673369884490967,
+      -1.8066848516464233
+    ]
+  },
+  {
+    "feature_index": 256,
+    "structure_index": 256,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      2.2213895320892334,
+      -1.5522440671920776,
+      -2.647921085357666
+    ]
+  },
+  {
+    "feature_index": 257,
+    "structure_index": 257,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      4.763204574584961,
+      -1.9851535558700562,
+      -2.2590060234069824
+    ]
+  },
+  {
+    "feature_index": 258,
+    "structure_index": 258,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      2.9727261066436768,
+      -1.9862948656082153,
+      -0.1564875841140747
+    ]
+  },
+  {
+    "feature_index": 259,
+    "structure_index": 259,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      1.702243447303772,
+      -2.4355690479278564,
+      0.25222253799438477
+    ]
+  },
+  {
+    "feature_index": 260,
+    "structure_index": 260,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      1.4608510732650757,
+      -2.0019049644470215,
+      1.700688123703003
+    ]
+  },
+  {
+    "feature_index": 261,
+    "structure_index": 261,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      1.4724599123001099,
+      -0.597650408744812,
+      1.7868150472640991
+    ]
+  },
+  {
+    "feature_index": 262,
+    "structure_index": 262,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      0.11498776078224182,
+      -2.490450620651245,
+      2.227290630340576
+    ]
+  },
+  {
+    "feature_index": 263,
+    "structure_index": 263,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      0.23472300171852112,
+      -3.736543893814087,
+      2.8623476028442383
+    ]
+  },
+  {
+    "feature_index": 264,
+    "structure_index": 264,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      -0.27201858162879944,
+      -1.4219059944152832,
+      3.216616153717041
+    ]
+  },
+  {
+    "feature_index": 265,
+    "structure_index": 265,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      0.6558692455291748,
+      -0.25280287861824036,
+      2.8840513229370117
+    ]
+  },
+  {
+    "feature_index": 266,
+    "structure_index": 266,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      -0.11526069045066833,
+      0.9645060300827026,
+      2.5814170837402344
+    ]
+  },
+  {
+    "feature_index": 267,
+    "structure_index": 267,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      -0.8291990756988525,
+      1.114074468612671,
+      1.3366156816482544
+    ]
+  },
+  {
+    "feature_index": 268,
+    "structure_index": 268,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "O2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      -0.796688437461853,
+      0.2107084095478058,
+      0.4582967758178711
+    ]
+  },
+  {
+    "feature_index": 269,
+    "structure_index": 269,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      -1.5901621580123901,
+      2.2977938652038574,
+      1.1003129482269287
+    ]
+  },
+  {
+    "feature_index": 270,
+    "structure_index": 270,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      -1.657425045967102,
+      3.3047783374786377,
+      2.110025644302368
+    ]
+  },
+  {
+    "feature_index": 271,
+    "structure_index": 271,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "O4",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      -2.342733860015869,
+      4.343351364135742,
+      1.9102344512939453
+    ]
+  },
+  {
+    "feature_index": 272,
+    "structure_index": 272,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      -0.9302653074264526,
+      3.11726975440979,
+      3.383322238922119
+    ]
+  },
+  {
+    "feature_index": 273,
+    "structure_index": 273,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "C7",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      -1.0448564291000366,
+      4.146422386169434,
+      4.474274635314941
+    ]
+  },
+  {
+    "feature_index": 274,
+    "structure_index": 274,
+    "chain": "B",
+    "position": 4,
+    "ccd": "DT",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 12,
+    "ref_pos": [
+      -0.22965487837791443,
+      1.989549994468689,
+      3.5907211303710938
+    ]
+  },
+  {
+    "feature_index": 275,
+    "structure_index": 275,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -0.7470499277114868,
+      3.5069432258605957,
+      0.39505648612976074
+    ]
+  },
+  {
+    "feature_index": 276,
+    "structure_index": 276,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -1.2566040754318237,
+      3.334120273590088,
+      -1.0190207958221436
+    ]
+  },
+  {
+    "feature_index": 277,
+    "structure_index": 277,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -1.9523606300354004,
+      4.246898174285889,
+      1.3223994970321655
+    ]
+  },
+  {
+    "feature_index": 278,
+    "structure_index": 278,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -0.3897310793399811,
+      1.9834253787994385,
+      1.0748519897460938
+    ]
+  },
+  {
+    "feature_index": 279,
+    "structure_index": 279,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      0.7091089487075806,
+      1.4322865009307861,
+      0.38796520233154297
+    ]
+  },
+  {
+    "feature_index": 280,
+    "structure_index": 280,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      0.9700194597244263,
+      0.018577098846435547,
+      0.9149750471115112
+    ]
+  },
+  {
+    "feature_index": 281,
+    "structure_index": 281,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -0.14927271008491516,
+      -0.797211766242981,
+      0.6676754951477051
+    ]
+  },
+  {
+    "feature_index": 282,
+    "structure_index": 282,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      2.176769256591797,
+      -0.6288188099861145,
+      0.24268925189971924
+    ]
+  },
+  {
+    "feature_index": 283,
+    "structure_index": 283,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      3.355935573577881,
+      -0.38964515924453735,
+      0.9657008647918701
+    ]
+  },
+  {
+    "feature_index": 284,
+    "structure_index": 284,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      1.8293131589889526,
+      -2.0948944091796875,
+      0.25761115550994873
+    ]
+  },
+  {
+    "feature_index": 285,
+    "structure_index": 285,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      0.3300296366214752,
+      -2.1192550659179688,
+      0.5574990510940552
+    ]
+  },
+  {
+    "feature_index": 286,
+    "structure_index": 286,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -0.40735024213790894,
+      -2.8417530059814453,
+      -0.4924234449863434
+    ]
+  },
+  {
+    "feature_index": 287,
+    "structure_index": 287,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -0.6280822157859802,
+      -2.2601563930511475,
+      -1.7942038774490356
+    ]
+  },
+  {
+    "feature_index": 288,
+    "structure_index": 288,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "O2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -0.21170707046985626,
+      -1.1019006967544556,
+      -2.0655839443206787
+    ]
+  },
+  {
+    "feature_index": 289,
+    "structure_index": 289,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -1.3198587894439697,
+      -3.01052188873291,
+      -2.7914462089538574
+    ]
+  },
+  {
+    "feature_index": 290,
+    "structure_index": 290,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -1.7589366436004639,
+      -4.33651876449585,
+      -2.4964804649353027
+    ]
+  },
+  {
+    "feature_index": 291,
+    "structure_index": 291,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "O4",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -2.35506010055542,
+      -5.00728702545166,
+      -3.3812994956970215
+    ]
+  },
+  {
+    "feature_index": 292,
+    "structure_index": 292,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -1.5035864114761353,
+      -4.9140520095825195,
+      -1.1598962545394897
+    ]
+  },
+  {
+    "feature_index": 293,
+    "structure_index": 293,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "C7",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -1.9105488061904907,
+      -6.331100940704346,
+      -0.8618749380111694
+    ]
+  },
+  {
+    "feature_index": 294,
+    "structure_index": 294,
+    "chain": "B",
+    "position": 5,
+    "ccd": "DT",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 13,
+    "ref_pos": [
+      -0.8393416404724121,
+      -4.195182800292969,
+      -0.23922951519489288
+    ]
+  },
+  {
+    "feature_index": 295,
+    "structure_index": 295,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      3.2082560062408447,
+      -4.341156005859375,
+      -2.712465524673462
+    ]
+  },
+  {
+    "feature_index": 296,
+    "structure_index": 296,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      3.8220794200897217,
+      -5.720312118530273,
+      -2.7801482677459717
+    ]
+  },
+  {
+    "feature_index": 297,
+    "structure_index": 297,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      1.8285499811172485,
+      -4.317389965057373,
+      -3.6971871852874756
+    ]
+  },
+  {
+    "feature_index": 298,
+    "structure_index": 298,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      2.779674530029297,
+      -4.019765853881836,
+      -1.0926930904388428
+    ]
+  },
+  {
+    "feature_index": 299,
+    "structure_index": 299,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      2.345240592956543,
+      -2.6835272312164307,
+      -0.9971858263015747
+    ]
+  },
+  {
+    "feature_index": 300,
+    "structure_index": 300,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      1.855010986328125,
+      -2.4069135189056396,
+      0.42920833826065063
+    ]
+  },
+  {
+    "feature_index": 301,
+    "structure_index": 301,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      1.5787352323532104,
+      -1.026729702949524,
+      0.5580399036407471
+    ]
+  },
+  {
+    "feature_index": 302,
+    "structure_index": 302,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      0.5901094079017639,
+      -3.212252378463745,
+      0.7672784924507141
+    ]
+  },
+  {
+    "feature_index": 303,
+    "structure_index": 303,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      0.6810120344161987,
+      -3.8032448291778564,
+      2.0427498817443848
+    ]
+  },
+  {
+    "feature_index": 304,
+    "structure_index": 304,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      -0.5046627521514893,
+      -2.1814355850219727,
+      0.7182939648628235
+    ]
+  },
+  {
+    "feature_index": 305,
+    "structure_index": 305,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      0.2397371232509613,
+      -0.8843849897384644,
+      0.9805528521537781
+    ]
+  },
+  {
+    "feature_index": 306,
+    "structure_index": 306,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      -0.4061180651187897,
+      0.2371211051940918,
+      0.2823318839073181
+    ]
+  },
+  {
+    "feature_index": 307,
+    "structure_index": 307,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      -1.4315460920333862,
+      1.0212745666503906,
+      0.9208371043205261
+    ]
+  },
+  {
+    "feature_index": 308,
+    "structure_index": 308,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "O2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      -1.7655004262924194,
+      0.8044259548187256,
+      2.116112470626831
+    ]
+  },
+  {
+    "feature_index": 309,
+    "structure_index": 309,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      -2.082089424133301,
+      2.059828281402588,
+      0.1819252371788025
+    ]
+  },
+  {
+    "feature_index": 310,
+    "structure_index": 310,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      -1.7864876985549927,
+      2.291016101837158,
+      -1.0634396076202393
+    ]
+  },
+  {
+    "feature_index": 311,
+    "structure_index": 311,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "N4",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      -2.458634853363037,
+      3.3362724781036377,
+      -1.7655127048492432
+    ]
+  },
+  {
+    "feature_index": 312,
+    "structure_index": 312,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      -0.7674511671066284,
+      1.4738569259643555,
+      -1.7572808265686035
+    ]
+  },
+  {
+    "feature_index": 313,
+    "structure_index": 313,
+    "chain": "B",
+    "position": 6,
+    "ccd": "DC",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 14,
+    "ref_pos": [
+      -0.1263352930545807,
+      0.49880707263946533,
+      -1.1067123413085938
+    ]
+  },
+  {
+    "feature_index": 314,
+    "structure_index": 314,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -1.4204773902893066,
+      -4.971810340881348,
+      2.2374699115753174
+    ]
+  },
+  {
+    "feature_index": 315,
+    "structure_index": 315,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -2.62566876411438,
+      -4.171223163604736,
+      2.679852247238159
+    ]
+  },
+  {
+    "feature_index": 316,
+    "structure_index": 316,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -1.953072428703308,
+      -6.3427605628967285,
+      1.4025381803512573
+    ]
+  },
+  {
+    "feature_index": 317,
+    "structure_index": 317,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -0.45160508155822754,
+      -4.034623622894287,
+      1.1915864944458008
+    ]
+  },
+  {
+    "feature_index": 318,
+    "structure_index": 318,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      0.1048012375831604,
+      -2.9711859226226807,
+      1.9281527996063232
+    ]
+  },
+  {
+    "feature_index": 319,
+    "structure_index": 319,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      0.8869662284851074,
+      -2.060372829437256,
+      0.9778766632080078
+    ]
+  },
+  {
+    "feature_index": 320,
+    "structure_index": 320,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      0.017038941383361816,
+      -1.5135602951049805,
+      0.016780465841293335
+    ]
+  },
+  {
+    "feature_index": 321,
+    "structure_index": 321,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      1.5545867681503296,
+      -0.9033703804016113,
+      1.714736819267273
+    ]
+  },
+  {
+    "feature_index": 322,
+    "structure_index": 322,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      2.8617477416992188,
+      -1.231612205505371,
+      2.1071279048919678
+    ]
+  },
+  {
+    "feature_index": 323,
+    "structure_index": 323,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      1.566541314125061,
+      0.19551420211791992,
+      0.6838946342468262
+    ]
+  },
+  {
+    "feature_index": 324,
+    "structure_index": 324,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      0.5750889778137207,
+      -0.27996253967285156,
+      -0.3788008987903595
+    ]
+  },
+  {
+    "feature_index": 325,
+    "structure_index": 325,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -0.489345908164978,
+      0.7149357199668884,
+      -0.5914655923843384
+    ]
+  },
+  {
+    "feature_index": 326,
+    "structure_index": 326,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -1.5433869361877441,
+      0.9087191224098206,
+      0.37448227405548096
+    ]
+  },
+  {
+    "feature_index": 327,
+    "structure_index": 327,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "O2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -1.595710277557373,
+      0.2138974666595459,
+      1.424747347831726
+    ]
+  },
+  {
+    "feature_index": 328,
+    "structure_index": 328,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -2.535642385482788,
+      1.9073712825775146,
+      0.14163140952587128
+    ]
+  },
+  {
+    "feature_index": 329,
+    "structure_index": 329,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -2.455624580383301,
+      2.7197186946868896,
+      -1.0295861959457397
+    ]
+  },
+  {
+    "feature_index": 330,
+    "structure_index": 330,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "O4",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -3.321249485015869,
+      3.613722801208496,
+      -1.22870671749115
+    ]
+  },
+  {
+    "feature_index": 331,
+    "structure_index": 331,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -1.3546000719070435,
+      2.5112595558166504,
+      -1.9936894178390503
+    ]
+  },
+  {
+    "feature_index": 332,
+    "structure_index": 332,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "C7",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -1.2305364608764648,
+      3.40254807472229,
+      -3.198960065841675
+    ]
+  },
+  {
+    "feature_index": 333,
+    "structure_index": 333,
+    "chain": "B",
+    "position": 7,
+    "ccd": "DT",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 15,
+    "ref_pos": [
+      -0.42340537905693054,
+      1.573850154876709,
+      -1.7492281198501587
+    ]
+  },
+  {
+    "feature_index": 334,
+    "structure_index": 334,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      -4.1794819831848145,
+      -1.7667274475097656,
+      -0.05950307846069336
+    ]
+  },
+  {
+    "feature_index": 335,
+    "structure_index": 335,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      -3.7016351222991943,
+      -1.002063274383545,
+      -1.2748442888259888
+    ]
+  },
+  {
+    "feature_index": 336,
+    "structure_index": 336,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      -3.8999693393707275,
+      -3.424604654312134,
+      -0.274067759513855
+    ]
+  },
+  {
+    "feature_index": 337,
+    "structure_index": 337,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      -3.3781986236572266,
+      -1.199409008026123,
+      1.3351930379867554
+    ]
+  },
+  {
+    "feature_index": 338,
+    "structure_index": 338,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      -2.015875816345215,
+      -1.5452814102172852,
+      1.2419456243515015
+    ]
+  },
+  {
+    "feature_index": 339,
+    "structure_index": 339,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      -1.252342700958252,
+      -0.9360453486442566,
+      2.421847343444824
+    ]
+  },
+  {
+    "feature_index": 340,
+    "structure_index": 340,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      0.09914225339889526,
+      -1.3278648853302002,
+      2.36525559425354
+    ]
+  },
+  {
+    "feature_index": 341,
+    "structure_index": 341,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      -1.3019601106643677,
+      0.5855974555015564,
+      2.419154405593872
+    ]
+  },
+  {
+    "feature_index": 342,
+    "structure_index": 342,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      -2.422548294067383,
+      1.0517847537994385,
+      3.1240038871765137
+    ]
+  },
+  {
+    "feature_index": 343,
+    "structure_index": 343,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      -0.020502746105194092,
+      0.9537162184715271,
+      3.114349842071533
+    ]
+  },
+  {
+    "feature_index": 344,
+    "structure_index": 344,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      0.8690239191055298,
+      -0.26952844858169556,
+      2.8995089530944824
+    ]
+  },
+  {
+    "feature_index": 345,
+    "structure_index": 345,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      1.983015537261963,
+      0.05314996838569641,
+      1.9916329383850098
+    ]
+  },
+  {
+    "feature_index": 346,
+    "structure_index": 346,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      3.268195629119873,
+      0.44237446784973145,
+      2.515502452850342
+    ]
+  },
+  {
+    "feature_index": 347,
+    "structure_index": 347,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "O2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      3.473219633102417,
+      0.4893494248390198,
+      3.758517265319824
+    ]
+  },
+  {
+    "feature_index": 348,
+    "structure_index": 348,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      4.321831703186035,
+      0.7813910841941833,
+      1.6146385669708252
+    ]
+  },
+  {
+    "feature_index": 349,
+    "structure_index": 349,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      4.074818134307861,
+      0.7748132944107056,
+      0.20853078365325928
+    ]
+  },
+  {
+    "feature_index": 350,
+    "structure_index": 350,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "O4",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      5.010171413421631,
+      1.0482358932495117,
+      -0.5905553102493286
+    ]
+  },
+  {
+    "feature_index": 351,
+    "structure_index": 351,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      2.724355697631836,
+      0.45096760988235474,
+      -0.29731428623199463
+    ]
+  },
+  {
+    "feature_index": 352,
+    "structure_index": 352,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "C7",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      2.455211639404297,
+      0.4447936415672302,
+      -1.7771114110946655
+    ]
+  },
+  {
+    "feature_index": 353,
+    "structure_index": 353,
+    "chain": "B",
+    "position": 8,
+    "ccd": "DT",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 16,
+    "ref_pos": [
+      1.7566279172897339,
+      0.09975922107696533,
+      0.5656986832618713
+    ]
+  },
+  {
+    "feature_index": 354,
+    "structure_index": 354,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "N1",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      -1.7181071043014526,
+      -0.35732126235961914,
+      0.954194188117981
+    ]
+  },
+  {
+    "feature_index": 355,
+    "structure_index": 355,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "C2",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      -2.98744797706604,
+      -0.9416058659553528,
+      1.2913250923156738
+    ]
+  },
+  {
+    "feature_index": 356,
+    "structure_index": 356,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "N3",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      -4.094780921936035,
+      -0.7676782608032227,
+      0.40574780106544495
+    ]
+  },
+  {
+    "feature_index": 357,
+    "structure_index": 357,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "C4",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      -3.980334997177124,
+      -0.12100469321012497,
+      -0.71689772605896
+    ]
+  },
+  {
+    "feature_index": 358,
+    "structure_index": 358,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "C5",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      -2.665419101715088,
+      0.4576987326145172,
+      -1.1228471994400024
+    ]
+  },
+  {
+    "feature_index": 359,
+    "structure_index": 359,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "C5A",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      -2.519502878189087,
+      1.179038643836975,
+      -2.4355878829956055
+    ]
+  },
+  {
+    "feature_index": 360,
+    "structure_index": 360,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "C6",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      -1.603806972503662,
+      0.3250037431716919,
+      -0.3088889420032501
+    ]
+  },
+  {
+    "feature_index": 361,
+    "structure_index": 361,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "O2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      -3.1366519927978516,
+      -1.604987621307373,
+      2.351961135864258
+    ]
+  },
+  {
+    "feature_index": 362,
+    "structure_index": 362,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "N4",
+    "element": 7,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      -5.134857177734375,
+      0.014979252591729164,
+      -1.5513314008712769
+    ]
+  },
+  {
+    "feature_index": 363,
+    "structure_index": 363,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "C1'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      -0.5358132719993591,
+      -0.5654327273368835,
+      1.8040978908538818
+    ]
+  },
+  {
+    "feature_index": 364,
+    "structure_index": 364,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "C2'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      0.24696479737758636,
+      -1.7838220596313477,
+      1.3476735353469849
+    ]
+  },
+  {
+    "feature_index": 365,
+    "structure_index": 365,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "C3'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 1,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      1.6651026010513306,
+      -1.4210679531097412,
+      1.6952329874038696
+    ]
+  },
+  {
+    "feature_index": 366,
+    "structure_index": 366,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "C4'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 2,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      1.6459852457046509,
+      0.11576575040817261,
+      1.717610239982605
+    ]
+  },
+  {
+    "feature_index": 367,
+    "structure_index": 367,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "O4'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      0.3070725202560425,
+      0.5659507513046265,
+      1.766968011856079
+    ]
+  },
+  {
+    "feature_index": 368,
+    "structure_index": 368,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "O3'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      2.0375165939331055,
+      -1.950060486793518,
+      2.9465627670288086
+    ]
+  },
+  {
+    "feature_index": 369,
+    "structure_index": 369,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "C5'",
+    "element": 6,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      2.325531005859375,
+      0.7143965363502502,
+      0.4801204800605774
+    ]
+  },
+  {
+    "feature_index": 370,
+    "structure_index": 370,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "O5'",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      3.700338840484619,
+      0.4092959761619568,
+      0.5057446360588074
+    ]
+  },
+  {
+    "feature_index": 371,
+    "structure_index": 371,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "P",
+    "element": 15,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      4.408111095428467,
+      1.0174641609191895,
+      -0.9206442832946777
+    ]
+  },
+  {
+    "feature_index": 372,
+    "structure_index": 372,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "OP1",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      5.894565105438232,
+      0.7444800138473511,
+      -0.8862178325653076
+    ]
+  },
+  {
+    "feature_index": 373,
+    "structure_index": 373,
+    "chain": "B",
+    "position": 9,
+    "ccd": "5CM",
+    "name": "OP2",
+    "element": 8,
+    "charge": 0.0,
+    "chirality": 0,
+    "ref_space_uid": 17,
+    "ref_pos": [
+      4.154231548309326,
+      2.6878745555877686,
+      -1.028494119644165
+    ]
+  }
+]

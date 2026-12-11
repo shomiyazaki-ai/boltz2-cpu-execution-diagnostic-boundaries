@@ -1,0 +1,23 @@
+{
+  "technical_output_complete": "PASS",
+  "chemical_geometry_eligibility": "PASS",
+  "science_review": "PENDING",
+  "errors": [],
+  "files": [
+    {
+      "name": "H_OH_model_0.cif",
+      "bytes": 31774,
+      "sha256": "7056026d26953da433a7eb730efde0807d1f78f46645c202e9fbac043f8c99b8"
+    },
+    {
+      "name": "confidence_H_OH_model_0.json",
+      "bytes": 672,
+      "sha256": "9bab5f26b0eb0a127be6d4e91aa25825c89fb3049de50af7ca7f24be9ad3888a"
+    },
+    {
+      "name": "plddt_H_OH_model_0.npz",
+      "bytes": 276,
+      "sha256": "90f6a9be08dbcd34daecd6de2f0121a999fe16e878a6569c69ab9284539a39e7"
+    }
+  ]
+}

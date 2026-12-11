@@ -1,21 +1,24 @@
 {
   "title": "Boltz-2 CPU Execution and Diagnostic Boundaries: A Windows 11 Technical Record",
   "upload_type": "other",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "creators": [
     {
       "name": "Miyazaki, Sho",
       "affiliation": "Independent researcher, Tokyo, Japan"
     }
   ],
-  "description": "A bounded Technical Record of two fixed Boltz-2 v2.2.1 CPU inference attempts on a personal Windows 11 computer with approximately 16 GiB RAM. Both the standard attempt and the chunking-enabled attempt ended MEMORY_STOP, without a successful final structure or confidence output. The archive provides the English README, two figures, three main tables, curated historical logs, provenance, corrections and offline read-only verification code. Isolated operator and test-only numerical checks, synthetic traces and a 96 MiB Windows small-worker regression provide limited evidence only. Real-model stage diagnostics were not run; the final feasibility decision was NO-GO / research STOP. Successful inference, end-to-end memory reduction, full-model numerical equivalence, real-model safety and independent scientific MSC are not established. Original prose/figures/data curation are CC BY 4.0; original verification/figure code is MIT; see LICENSE_SCOPE.md. No specific funding was received for this independent study. The author declares no competing interests. Personal resources only; no institutional research resources or funding. AI assistance and author responsibility are disclosed in docs/AI_DISCLOSURE.md.",
+  "description": "This Technical Record documents five fixed Boltz-2 v2.2.1 Windows CPU attempts. In November, two 263-token protein attempts ended in MEMORY_STOP. In December, an 18-token RNA–DNA hybrid and a 16-token L-RNA duplex returned coordinates. Both retained a runtime failure label. The hybrid retained 63 of 63 ordered sugar signs under a limited post-hoc assessment. Direct L retained 0 of 64 and had an N1 P–OP2 distance of 0.626991 Å. Isolated tests covered the mapped stereochemical and distance constraints. A steering attempt stopped before model load, leaving its inference cost and benefit unevaluated. This archive contains the technical narrative, supplement, original and curated evidence, figures, provenance, and offline Python checks for 2,973 geometry rows with optional local potential controls. It provides no general memory requirement, prediction accuracy, causal mechanism or whole-model improvement. Author material is CC BY 4.0 within the author's rights. Original Python code is MIT. See LICENSE_SCOPE.md for upstream terms. No specific funding was received for this independent study. The author declares no competing interests.",
   "keywords": [
     "Boltz-2",
-    "CPU-only inference",
+    "CPU inference",
+    "Windows 11",
     "memory monitoring",
     "Windows Job Objects",
-    "diagnostic instrumentation",
-    "failure analysis",
+    "nucleic acids",
+    "stereochemistry",
+    "chemical eligibility",
+    "non-inference diagnostics",
     "reproducibility"
   ],
   "access_right": "open",
@@ -25,7 +28,12 @@
       "identifier": "10.5281/zenodo.23910491",
       "scheme": "doi",
       "relation": "references"
+    },
+    {
+      "identifier": "https://github.com/shomiyazaki-ai/boltz2-cpu-execution-diagnostic-boundaries",
+      "scheme": "url",
+      "relation": "issupplementedby"
     }
   ],
-  "notes": "UNPUBLISHED PRE-RELEASE CANDIDATE. A direct Zenodo draft exists, with version DOI 10.5281/zenodo.23934898 reserved; the author-provided preview confirms Other, both scoped CC BY 4.0 and MIT licenses, copyright, related A+B DOI, and initial ZIP upload/save. That earlier Zenodo ZIP still contains the superseded Windows-incompatible verifier and MUST be replaced before publication. This revision is a candidate for replacement, not evidence of new upload, current preview, or Zenodo Publish. The GitHub repository https://github.com/shomiyazaki-ai/boltz2-cpu-execution-diagnostic-boundaries exists and is private; initial staging commit 16cd45cffe05e8a7c2b6dd16ac4211db31cd7035. Final release commit/tag, GitHub public visibility, Zenodo replacement upload/preview and publication are pending. Mixed scoped licenses: CC BY 4.0 for author prose/figures/data curation, MIT for author Python code; see LICENSE_SCOPE.md. A single legacy .zenodo.json license value cannot represent file-specific scopes. Do NOT auto-publish or infer that all files are CC BY 4.0. This legacy metadata file is not the authoritative form-ready mixed-license declaration. Confirm the two licenses in the unchanged Zenodo draft metadata before publishing."
+  "notes": "Direct versioned deposit. Declare both scoped licenses in the deposit form. Consult LICENSE_SCOPE.md and docs/RIGHTS_AND_ATTRIBUTION.md. Identifiers at publication are maintained externally."
 }

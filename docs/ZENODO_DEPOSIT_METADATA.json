@@ -1,50 +1,55 @@
 {
-  "schema_note": "Human/form-ready metadata record, NOT an API-validated request. The author-provided Zenodo draft preview of 4 November 2026 confirms the reserved DOI, first ZIP upload, both licenses, copyright and related work. Replacement ZIP and its preview are still pending; nothing published.",
-  "resource_type": "Other",
-  "descriptive_resource_label": "Technical Record",
   "title": "Boltz-2 CPU Execution and Diagnostic Boundaries: A Windows 11 Technical Record",
-  "version": "1.0.0",
+  "upload_type": "other",
+  "version": "1.1.0",
   "creators": [
     {
       "name": "Miyazaki, Sho",
       "affiliation": "Independent researcher, Tokyo, Japan"
     }
   ],
-  "description": "A bounded Technical Record of two fixed Boltz-2 v2.2.1 CPU inference attempts on a personal Windows 11 computer with approximately 16 GiB RAM. Both the standard attempt and the chunking-enabled attempt ended MEMORY_STOP, without a successful final structure or confidence output. The archive provides the English README, two figures, three main tables, curated historical logs, provenance, corrections and offline read-only verification code. Isolated operator and test-only numerical checks, synthetic traces and a 96 MiB Windows small-worker regression provide limited evidence only. Real-model stage diagnostics were not run; the final feasibility decision was NO-GO / research STOP. Successful inference, end-to-end memory reduction, full-model numerical equivalence, real-model safety and independent scientific MSC are not established. Original prose/figures/data curation are CC BY 4.0; original verification/figure code is MIT; see LICENSE_SCOPE.md. No specific funding was received for this independent study. The author declares no competing interests. Personal resources only; no institutional research resources or funding. AI assistance and author responsibility are disclosed in docs/AI_DISCLOSURE.md.",
+  "description": "This Technical Record documents five fixed Boltz-2 v2.2.1 Windows CPU attempts. In November, two 263-token protein attempts ended in MEMORY_STOP. In December, an 18-token RNA–DNA hybrid and a 16-token L-RNA duplex returned coordinates. Both retained a runtime failure label. The hybrid retained 63 of 63 ordered sugar signs under a limited post-hoc assessment. Direct L retained 0 of 64 and had an N1 P–OP2 distance of 0.626991 Å. Isolated tests covered the mapped stereochemical and distance constraints. A steering attempt stopped before model load, leaving its inference cost and benefit unevaluated. This archive contains the technical narrative, supplement, original and curated evidence, figures, provenance, and offline Python checks for 2,973 geometry rows with optional local potential controls. It provides no general memory requirement, prediction accuracy, causal mechanism or whole-model improvement. Author material is CC BY 4.0 within the author's rights. Original Python code is MIT. See LICENSE_SCOPE.md for upstream terms. No specific funding was received for this independent study. The author declares no competing interests.",
   "keywords": [
     "Boltz-2",
-    "CPU-only inference",
+    "CPU inference",
+    "Windows 11",
     "memory monitoring",
     "Windows Job Objects",
-    "diagnostic instrumentation",
-    "failure analysis",
+    "nucleic acids",
+    "stereochemistry",
+    "chemical eligibility",
+    "non-inference diagnostics",
     "reproducibility"
   ],
-  "licenses": [
-    {
-      "id": "CC-BY-4.0",
-      "scope": "Original prose, figures, tables and author-origin data/log curation"
-    },
-    {
-      "id": "MIT",
-      "scope": "New verification and figure-generation Python code"
-    }
-  ],
+  "access_right": "open",
+  "language": "eng",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.23910491",
       "scheme": "doi",
       "relation": "references"
+    },
+    {
+      "identifier": "https://github.com/shomiyazaki-ai/boltz2-cpu-execution-diagnostic-boundaries",
+      "scheme": "url",
+      "relation": "issupplementedby"
     }
   ],
+  "notes": "Direct versioned deposit. Declare both scoped licenses in the deposit form. Consult LICENSE_SCOPE.md and docs/RIGHTS_AND_ATTRIBUTION.md. Identifiers at publication are maintained externally.",
+  "licenses": [
+    "CC-BY-4.0",
+    "MIT"
+  ],
+  "resource_type": "Other",
+  "publisher": "Zenodo",
+  "concept_doi": "10.5281/zenodo.23934897",
+  "prior_version_doi": "10.5281/zenodo.23934898",
+  "version_doi": null,
   "publication_date": null,
-  "doi": "10.5281/zenodo.23934898",
   "release_commit": null,
-  "state": "ZENODO DRAFT; DOI RESERVED; INITIAL ZIP UPLOADED AND PREVIEW CHECKED; REPLACEMENT ZIP PENDING; NOT PUBLISHED",
-  "license_scope_authority": "LICENSE_SCOPE.md; licenses[] are file-scoped deposit-form instructions, not an OR dual-license grant for every file.",
-  "chunking_execution_caveat": "Local adapter application was recorded before checkpoint load; actual entry into the patched MSA-module boundary during full-model inference was not traced.",
-  "doi_status": "RESERVED AND DISPLAYED IN AUTHOR-PROVIDED UNPUBLISHED ZENODO PREVIEW; NOT PUBLISHED",
-  "copyright": "Copyright © 2026 Sho Miyazaki for author-original materials. Third-party materials retain their respective rights. Licensing is file-specific: CC BY 4.0 applies to author-original prose, figures, and eligible curated materials; MIT applies to author-original code. See LICENSE_SCOPE.md and docs/RIGHTS_AND_ATTRIBUTION.md for details.",
-  "repository_url": "https://github.com/shomiyazaki-ai/boltz2-cpu-execution-diagnostic-boundaries",
-  "initial_staging_commit": "16cd45cffe05e8a7c2b6dd16ac4211db31cd7035"
+  "release_tag": null,
+  "git_tree": null,
+  "status_at_preparation": "Unpublished candidate",
+  "copyright": "Copyright (c) 2026 Sho Miyazaki for original contributions",
+  "source_terms": "Public archive data under CC0 where applicable. Original sources retain their terms. See LICENSE_SCOPE.md."
 }

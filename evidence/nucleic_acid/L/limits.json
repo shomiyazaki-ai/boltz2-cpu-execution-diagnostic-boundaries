@@ -1,0 +1,14 @@
+{
+  "job_cap_bytes": 6442450944,
+  "gate_a_bytes": 9663676416,
+  "gate_b_bytes": 4294967296,
+  "memory_stop_bytes": 2147483648,
+  "poll_ns": 150000000,
+  "load_seconds": 180,
+  "gate_b_seconds": 120,
+  "predict_seconds": 1800,
+  "cleanup_seconds": 5,
+  "max_real_attempts": 1,
+  "auto_retry": false,
+  "dynamic_cap": false
+}

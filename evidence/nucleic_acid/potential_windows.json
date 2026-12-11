@@ -1,0 +1,846 @@
+{
+  "torch": "2.14.1+cpu",
+  "numpy": "1.26.4",
+  "source_sha256": "85715641203c6eb1bd26da769b6168dad7586e505fe163bcaaeddccdf67164d8",
+  "source_hashes": {
+    "data/const.py": "d4cfbcf19e8791f298e8c90db6a723ddbf4ffa85fdc445e5ba1dea33fbbc74d5",
+    "model/potentials/schedules.py": "3c4fe0ca97a122e8d3148dc7e5401b2ac1b112f3806a2e98351d719086e9534f",
+    "model/potentials/potentials.py": "1e4a79f1454e5a71ca5a3eb82fca5451a7dc2bed8a45df9f0a814f62a6219f38"
+  },
+  "steering_args": {
+    "fk_steering": true,
+    "num_particles": 3,
+    "fk_lambda": 4.0,
+    "fk_resampling_interval": 3,
+    "physical_guidance_update": true,
+    "contact_guidance_update": true,
+    "num_gd_steps": 20
+  },
+  "chiral_count": 64,
+  "reference_satisfied": 64,
+  "mirror_violations": 64,
+  "N1_indices": [
+    175,
+    177
+  ],
+  "effective_bounds": [
+    1.4707649946212769,
+    1.9134835004806519
+  ],
+  "raw_bounds": [
+    1.680874228477478,
+    1.7008742094039917
+  ],
+  "actual_synthetic_distance": 0.626983642578125,
+  "features_unchanged": true,
+  "active_constraint_counts": {
+    "SymmetricChainCOMPotential": 0,
+    "VDWOverlapPotential": 29575,
+    "ConnectionsPotential": 0,
+    "PoseBustersPotential": 3544,
+    "ChiralAtomPotential": 64,
+    "StereoBondPotential": 0,
+    "PlanarBondPotential": 0,
+    "ContactPotentital": 0,
+    "TemplateReferencePotential": 0
+  },
+  "results": [
+    {
+      "case": "L_reference",
+      "potential": "ChiralAtomPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "mirrored_reference",
+      "potential": "ChiralAtomPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        70.6961669921875
+      ],
+      "gradient_norm": 11.080073356628418,
+      "gradient_max": 1.5030449628829956,
+      "translation_gradient_residual": 5.960464477539062e-07,
+      "fd": -11.0931396484375,
+      "analytic": -11.080073356628418,
+      "fd_relative_error": 0.001179260406364133,
+      "small_descent_energy": 70.67398071289062
+    },
+    {
+      "case": "N1_P_OP2_reference_isolated",
+      "potential": "PoseBustersPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "N1_P_OP2_compressed_isolated",
+      "potential": "PoseBustersPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.8437813520431519
+      ],
+      "gradient_norm": 1.4142135381698608,
+      "gradient_max": 1.0,
+      "translation_gradient_residual": 0.0,
+      "fd": -1.4190673828125,
+      "analytic": -1.4142135381698608,
+      "fd_relative_error": 0.003432186520375515,
+      "small_descent_energy": 0.8409432172775269
+    },
+    {
+      "case": "heterogeneous_three_particles",
+      "potential": "ChiralAtomPotential",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        70.6961669921875,
+        0.0
+      ],
+      "gradient_norm": 11.080073356628418,
+      "gradient_max": 1.5030449628829956,
+      "translation_gradient_residual": 5.960464477539062e-07,
+      "fd": -11.0931396484375,
+      "analytic": -11.080073356628418,
+      "fd_relative_error": 0.001179260406364133,
+      "small_descent_energy": 70.67398071289062,
+      "batch_single_match": true
+    },
+    {
+      "case": "heterogeneous_three_particles",
+      "potential": "PoseBustersPotential",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.8437813520431519,
+        0.0
+      ],
+      "gradient_norm": 1.4142135381698608,
+      "gradient_max": 1.0,
+      "translation_gradient_residual": 0.0,
+      "fd": -1.4190673828125,
+      "analytic": -1.4142135381698608,
+      "fd_relative_error": 0.003432186520375515,
+      "small_descent_energy": 0.8409432172775269,
+      "batch_single_match": true
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "SymmetricChainCOMPotential",
+      "t": 0.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "SymmetricChainCOMPotential",
+      "t": 0.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "VDWOverlapPotential",
+      "t": 0.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "VDWOverlapPotential",
+      "t": 0.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ConnectionsPotential",
+      "t": 0.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ConnectionsPotential",
+      "t": 0.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PoseBustersPotential",
+      "t": 0.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PoseBustersPotential",
+      "t": 0.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ChiralAtomPotential",
+      "t": 0.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ChiralAtomPotential",
+      "t": 0.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "StereoBondPotential",
+      "t": 0.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "StereoBondPotential",
+      "t": 0.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PlanarBondPotential",
+      "t": 0.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PlanarBondPotential",
+      "t": 0.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ContactPotentital",
+      "t": 0.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ContactPotentital",
+      "t": 0.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "TemplateReferencePotential",
+      "t": 0.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "TemplateReferencePotential",
+      "t": 0.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "SymmetricChainCOMPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "SymmetricChainCOMPotential",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "VDWOverlapPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "VDWOverlapPotential",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ConnectionsPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ConnectionsPotential",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PoseBustersPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PoseBustersPotential",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ChiralAtomPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ChiralAtomPotential",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "StereoBondPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "StereoBondPotential",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PlanarBondPotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PlanarBondPotential",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ContactPotentital",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ContactPotentital",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "TemplateReferencePotential",
+      "t": 0.5,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "TemplateReferencePotential",
+      "t": 0.5,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "SymmetricChainCOMPotential",
+      "t": 1.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "SymmetricChainCOMPotential",
+      "t": 1.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "VDWOverlapPotential",
+      "t": 1.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "VDWOverlapPotential",
+      "t": 1.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ConnectionsPotential",
+      "t": 1.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ConnectionsPotential",
+      "t": 1.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PoseBustersPotential",
+      "t": 1.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PoseBustersPotential",
+      "t": 1.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ChiralAtomPotential",
+      "t": 1.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ChiralAtomPotential",
+      "t": 1.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "StereoBondPotential",
+      "t": 1.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "StereoBondPotential",
+      "t": 1.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PlanarBondPotential",
+      "t": 1.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "PlanarBondPotential",
+      "t": 1.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ContactPotentital",
+      "t": 1.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "ContactPotentital",
+      "t": 1.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "TemplateReferencePotential",
+      "t": 1.0,
+      "particles": 1,
+      "energy": [
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    },
+    {
+      "case": "separated_reference_smoke",
+      "potential": "TemplateReferencePotential",
+      "t": 1.0,
+      "particles": 3,
+      "energy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_norm": 0.0,
+      "gradient_max": 0.0,
+      "translation_gradient_residual": 0.0
+    }
+  ],
+  "failures": []
+}

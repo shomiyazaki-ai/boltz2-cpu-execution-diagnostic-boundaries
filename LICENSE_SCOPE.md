@@ -1,16 +1,15 @@
 # License scope
 
-Copyright (c) 2026 Sho Miyazaki for original contributions.
+Copyright © 2026 Sho Miyazaki for original contributions. The licenses below apply to different materials. They are not alternatives for the entire deposit.
 
-| Material | Terms |
+| Material | Scope |
 | --- | --- |
-| README, docs, original figures, tables, derived data, curated author-origin logs and inert author-method excerpts | Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/ |
-| `verification/verify_record.py` and `figures/make_figures.py` | MIT; full text in `LICENSE` |
-| Upstream Boltz implementations and model weights | Not included; upstream rights are not granted by this record |
-| External papers, official documentation, MSA/service data | Reference only; not relicensed by this record |
+| Original prose, figures, tables, selection, curated logs, inert author-method excerpts, author-created metadata and numerical summaries | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the author's rights |
+| Prediction CIFs, confidence files, recovered matrices and other generated numerical output | CC BY 4.0 within the author's rights. No independent rights are asserted in component facts or third-party content |
+| Original Python programs in `figures` and `verification` | [MIT](LICENSE), including the earlier programs as revised |
+| Experimental crosswalk, component facts, atom and feature extracts | Author selection and presentation under CC BY 4.0 within the author's rights. Underlying archive facts and upstream terms remain separate |
+| Boltz notice | [Upstream MIT text](docs/BOLTZ_LICENSE.txt), preserved for attribution. Code and weights are absent |
+| Cited papers, upstream documentation, implementation, external databases | References only, original rights retained |
 
-Numerical facts may not themselves attract copyright; CC BY 4.0 grants apply to the author's protectable selection, curation and presentation to the extent the author holds rights. This declaration does not create exclusive rights over facts. Method excerpts are selections from author-written harnesses, distributed as inert text; they do not contain copied Boltz implementation bodies. MIT code and CC BY material have separate scopes. Zenodo should list both scoped licenses. No institutional rights or third-party rights are silently assigned to the author.
+See the [file register](docs/PUBLIC_PROVENANCE.csv) and [source attribution](docs/RIGHTS_AND_ATTRIBUTION.md). The register and checksum list themselves are author curation under CC BY 4.0 to the extent protectable. The license files retain their own terms. A standalone license field in the citation or legacy deposit JSON would misdescribe this split and is omitted. Specify CC BY 4.0 and MIT separately on deposit.
 
-The user has confirmed personal resources, independent scope, authorship and the stated funding/conflict declarations. Final author review remains required; the current Work is not a legal adjudication of authorship or employment obligations.
-
-Machine-readable citation note: `CITATION.cff` intentionally contains no `license` value; CFF multi-license arrays mean OR alternatives, not different licenses assigned to separate files. For this resource, use the scoped rows above. Legacy `.zenodo.json` likewise contains no single-license declaration; direct Zenodo deposit must explicitly declare both applicable scopes.

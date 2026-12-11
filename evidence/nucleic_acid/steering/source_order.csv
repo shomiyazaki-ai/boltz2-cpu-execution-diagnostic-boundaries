@@ -1,0 +1,6 @@
+module,lines,source_sha256,observation
+real_worker.py,"14,24-28",178fe310127c705bf11d6311fcd2035a88a75281f002ca0350a8f3ceb048fe57,"Claimed event, call real execution, exception event"
+real_execution.py,176-178,66a216ad60cbd98a1daf598ccbe02e99c648fb623f196f21753599da05d0c3c3,Invoke load boundary before checkpoint API
+real_session.py,"77-85,99-109",a91a4e82468e00c9e2debb67fca5334b23d3bff420ed064db825d69497ec7888,"Check current memory before LOAD_ENTER, recheck after event"
+real_policy.py,51-53,c58ed69002679f3691f59ab6d50a08e81241463e291b5ec45f89209861fea387,Raise MemoryError on threshold denial
+protocol.py,89-93,1310cc78a76aca4f03370ff2f664f00c4934f2256065c58e555994a945218144,Use smaller of available physical and commit headroom bytes
